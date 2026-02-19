@@ -1,0 +1,3327 @@
+{
+  "responseStatus": {
+    "status": true,
+    "message": "Data fetched from database"
+  },
+  "responseData": {
+    "result": {
+      "htmlUrl": "https://myscore.cibil.com/CreditView/webtokenasset.page?enterprise=JunoonCapita&pcc=OPAPS3886D&webtoken=tAVdzntra9iKoCK8pPtJQqlIjE91FEmbHaoD-Nz-9LKpToV7SggvmbjPaO-aRzSFzWOUMK2t75n8T4MSq9d-NA",
+      "cibilData": {
+        "GetCustomerAssetsResponse": {
+          "ResponseKey": "e067f3b4a79df259:9f3dd4e:19aefd36868:-2571",
+          "ResponseStatus": "Success",
+          "GetCustomerAssetsSuccess": {
+            "Asset": {
+              "Type": "SingleCreditReport",
+              "Status": "Active",
+              "AssetId": "24092482209",
+              "CreationDate": "2025-12-06T00:43:47.204+05:30",
+              "ExpirationDate": "2027-12-06T00:43:47.204+05:30",
+              "SafetyCheckFailure": false,
+              "TrueLinkCreditReport": {
+                "Frozen": "",
+                "Message": {
+                  "Code": {
+                    "rank": "100000",
+                    "symbol": "",
+                    "description": "",
+                    "abbreviation": ""
+                  },
+                  "Type": {
+                    "rank": "100000",
+                    "symbol": "ZZ",
+                    "description": "",
+                    "abbreviation": ""
+                  },
+                  "text": ""
+                },
+                "Sources": {
+                  "Source": {
+                    "Bureau": {
+                      "rank": "100000",
+                      "symbol": "CIBIL",
+                      "description": "",
+                      "abbreviation": ""
+                    },
+                    "InquiryDate": "2025-12-06T00:43:46.000+05:30",
+                    "OriginalData": "ewogICJJQ1JTX1N1YmplY3RJbnF1aXJ5QnlUVUVGX1Jlc3BvbnNlIjp7CiAgICAiaGVhZGVyIjp7CiAgICAgICJtc2dSZWZOdW0iOiJiYzJhOWJlNC0wNzJhLTRhYjItOTk4Mi1iY2FiOTc2ODI4MGYiCiAgICB9LAogICAgInN1Y2Nlc3MiOnRydWUsCiAgICAidGltZXN0YW1wIjoiMjAyNS0xMi0wNlQwMDo0Mzo0NiswNTMwIiwKICAgICJkdXBsaWNhdGVkSW5xdWlyeSI6ZmFsc2UsCiAgICAiZWNuIjoxMDAxOTk3MTEwOSwKICAgICJmaXJzdEVjbiI6NDUwNTAwNzE1MiwKICAgICJzdWJqZWN0UmV0dXJuQ29kZSI6MSwKICAgICJzdWJqZWN0IjpbewogICAgICAiZmlkIjo3NDA0NjYxMDgsCiAgICAgICJuYW1lIjp7CiAgICAgICAgIm5hbWUxIjoiUElZVVNIICBTSEFSTUEiLAogICAgICAgICJkb2IiOiIyMDAwMDgwMyIsCiAgICAgICAgImdlbmRlciI6IjIiLAogICAgICAgICJlcnJvckNvZGVTZWdtZW50IjoiWloiCiAgICAgIH0sCiAgICAgICJpZCI6W3sKICAgICAgICAic2VyaWFsTnVtYmVyIjoxMDEyMzAyNTg0LAogICAgICAgICJpZFR5cGUiOiIwMSIsCiAgICAgICAgImlkTnVtYmVyIjoiT1BBUFMzODg2RCIsCiAgICAgICAgImVucmljaE1vZGUiOiJSIgogICAgICB9LHsKICAgICAgICAic2VyaWFsTnVtYmVyIjo3NjAyNTk5NjQsCiAgICAgICAgImlkVHlwZSI6IjAzIiwKICAgICAgICAiaWROdW1iZXIiOiJORUMyNDk2MzYyIiwKICAgICAgICAiZW5yaWNoTW9kZSI6IlIiCiAgICAgIH0sewogICAgICAgICJzZXJpYWxOdW1iZXIiOjk2NDgxMTEwNSwKICAgICAgICAiaWRUeXBlIjoiMDYiLAogICAgICAgICJpZE51bWJlciI6IlhYWFhYWFhYWFhYWCIsCiAgICAgICAgImV4cGlyeURhdGUiOiIyMDUwMDQwMiIsCiAgICAgICAgImVucmljaE1vZGUiOiJSIgogICAgICB9LHsKICAgICAgICAic2VyaWFsTnVtYmVyIjoxNDI2MzE5MTY2LAogICAgICAgICJpZFR5cGUiOiIwOSIsCiAgICAgICAgImlkTnVtYmVyIjoiNDAwNjU5MDI2MTMxMTEiLAogICAgICAgICJlbnJpY2hNb2RlIjoiUiIKICAgICAgfV0sCiAgICAgICJ0ZWxlcGhvbmUiOlt7CiAgICAgICAgInNlcmlhbE51bWJlciI6MTM0OTQxMDcwMSwKICAgICAgICAidGVsZXBob25lVHlwZSI6IjAxIiwKICAgICAgICAidGVsZXBob25lTnVtYmVyIjoiNzk4MjEwMzg5MSIsCiAgICAgICAgImVucmljaE1vZGUiOiJSIgogICAgICB9XSwKICAgICAgImFkZHJlc3MiOlt7CiAgICAgICAgInNlcmlhbE51bWJlciI6MTg0NTI1MTQ4MiwKICAgICAgICAibGluZTEiOiJQTE9UIE5PIDEzNyBTRUNUT1IgNDQgR1VSR0FPTiIsCiAgICAgICAgInN0YXRlQ29kZSI6IjA2IiwKICAgICAgICAicGluQ29kZSI6MTIyMDAxLAogICAgICAgICJhZGRyZXNzQ2F0ZWdvcnkiOiIwMyIsCiAgICAgICAgInJlc2lkZW5jZUNvZGUiOiIwMSIsCiAgICAgICAgInJlcG9ydGVkRGF0ZSI6IjIwMjMwOTMwIiwKICAgICAgICAiZW5yaWNoTW9kZSI6IlIiLAogICAgICAgICJtZW1iZXJTaG9ydE5hbWUiOiJIREZDIEJBTksiCiAgICAgIH0sewogICAgICAgICJzZXJpYWxOdW1iZXIiOjE1ODUwNjk4NTYsCiAgICAgICAgImxpbmUxIjoiQkFOR0FMT1JFIE5PUlRILEtBUk5BVEFLQSIsCiAgICAgICAgInN0YXRlQ29kZSI6Ijk5IiwKICAgICAgICAicGluQ29kZSI6OTk5OTk4LAogICAgICAgICJhZGRyZXNzQ2F0ZWdvcnkiOiIwMiIsCiAgICAgICAgInJlcG9ydGVkRGF0ZSI6IjIwMjIwNTE5IiwKICAgICAgICAiZW5yaWNoTW9kZSI6IkUiLAogICAgICAgICJtZW1iZXJTaG9ydE5hbWUiOiJOQVZJIgogICAgICB9LHsKICAgICAgICAic2VyaWFsTnVtYmVyIjoxNDYxOTAzNTY5LAogICAgICAgICJsaW5lMSI6IjcxOFwvMSwgQ0hJUkFHIERFTEhJLCBTT1VUSCBERUxISSwgREVMSEkiLAogICAgICAgICJsaW5lMiI6IjcxOFwvMSwgQ0hJUkFHIERFTEhJLCBTT1VUSCBERUxISSwgREVMSEkiLAogICAgICAgICJsaW5lNSI6IlNPVVRIIERFTEhJIiwKICAgICAgICAic3RhdGVDb2RlIjoiMDciLAogICAgICAgICJwaW5Db2RlIjoxMTAwMTcsCiAgICAgICAgImFkZHJlc3NDYXRlZ29yeSI6IjAxIiwKICAgICAgICAicmVzaWRlbmNlQ29kZSI6IjAxIiwKICAgICAgICAicmVwb3J0ZWREYXRlIjoiMjAyMTA3MzEiLAogICAgICAgICJlbnJpY2hNb2RlIjoiUiIsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkpBTEFOQ0hFTUlDQUwiCiAgICAgIH1dLAogICAgICAiZW1haWwiOlt7CiAgICAgICAgInNlcmlhbE51bWJlciI6NTE5MTU4MDMzLAogICAgICAgICJlbWFpbElEIjoiUElZVVNITklLVTcxOEBHTUFJTC5DT00iCiAgICAgIH0sewogICAgICAgICJzZXJpYWxOdW1iZXIiOjE3Mjk4NjkyMiwKICAgICAgICAiZW1haWxJRCI6IlBJWVVTSE5JS1U3MThAR01BSUwuQ09NIgogICAgICB9XSwKICAgICAgImFjY291bnQiOlt7CiAgICAgICAgInNlcmlhbE51bWJlciI6MTgxMDM2NzcwMiwKICAgICAgICAiZmlsZVNpbmNlRGF0ZSI6IjIwMjExMDE0IiwKICAgICAgICAiYWNjb3VudE51bWJlciI6IkNSQTY0QzYwREZJRDE2NDEzODQ1IiwKICAgICAgICAiYWNjb3VudFR5cGUiOiI2OSIsCiAgICAgICAgIm1lbWJlcktvYiI6Ik5CIiwKICAgICAgICAibWVtYmVyQ29kZSI6NDcxOTAwMDEsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkpBTEFOQ0hFTUlDQUwiLAogICAgICAgICJvd25lcnNoaXBJbmRpY2F0b3IiOiIxIiwKICAgICAgICAiZGF0ZU9wZW5lZCI6IjIwMjEwMzE2IiwKICAgICAgICAicmVwb3J0ZWREYXRlIjoiMjAyNTExMTUiLAogICAgICAgICJoaWdoQ3JlZGl0QW1vdW50IjoxMDAwLAogICAgICAgICJjdXJyZW50QmFsYW5jZSI6MzIwMiwKICAgICAgICAiYW1vdW50T3ZlcmR1ZSI6MzIwMiwKICAgICAgICAicGF5bWVudEhpc3RvcnkiOls5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw4ODgsODMxLDgzMSw3NDIsNzQyLDc0Miw2OTcsNjg1LDY1NSw2MjQsNTk1LDU2NV0sCiAgICAgICAgInBheW1lbnRIaXN0U3RhcnREYXRlIjoiMjAyNTExMDEiLAogICAgICAgICJwYXltZW50SGlzdEVuZERhdGUiOiIyMDIyMTIwMSIsCiAgICAgICAgInZhbHVlT2ZDb2xsYXRlcmFsIjotMSwKICAgICAgICAiY3JlZGl0TGltaXQiOi0xLAogICAgICAgICJjYXNoTGltaXQiOi0xLAogICAgICAgICJyYXRlT2ZJbnRlcmVzdCI6LTEuMDAwMDAwLAogICAgICAgICJyZXBheW1lbnRUZW51cmUiOjMsCiAgICAgICAgIkVNSUFtb3VudCI6LTEsCiAgICAgICAgIndyaXR0ZW5PZmZBbXRUb3RhbCI6LTEsCiAgICAgICAgIndyaXR0ZW5PZmZBbXRQcmluY2lwYWwiOi0xLAogICAgICAgICJzZXR0bGVtZW50QW1vdW50IjotMSwKICAgICAgICAicGF5bWVudEZyZXF1ZW5jeSI6IjA1IiwKICAgICAgICAiYWN0dWFsUGF5bWVudEFtb3VudCI6LTEKICAgICAgfSx7CiAgICAgICAgInNlcmlhbE51bWJlciI6MTgxMDgzODQ1OCwKICAgICAgICAiZmlsZVNpbmNlRGF0ZSI6IjIwMjExMDE0IiwKICAgICAgICAiYWNjb3VudE51bWJlciI6IkNSMkYxODYwRkVJRDE2MDM3NjQ3IiwKICAgICAgICAiYWNjb3VudFR5cGUiOiI2OSIsCiAgICAgICAgIm1lbWJlcktvYiI6Ik5CIiwKICAgICAgICAibWVtYmVyQ29kZSI6NDcxOTAwMDEsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkpBTEFOQ0hFTUlDQUwiLAogICAgICAgICJvd25lcnNoaXBJbmRpY2F0b3IiOiIxIiwKICAgICAgICAiZGF0ZU9wZW5lZCI6IjIwMjEwMzA1IiwKICAgICAgICAicmVwb3J0ZWREYXRlIjoiMjAyNTExMTUiLAogICAgICAgICJoaWdoQ3JlZGl0QW1vdW50IjoxMDAwLAogICAgICAgICJjdXJyZW50QmFsYW5jZSI6MzMyNiwKICAgICAgICAiYW1vdW50T3ZlcmR1ZSI6MzMyNiwKICAgICAgICAicGF5bWVudEhpc3RvcnkiOls5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw5MDAsOTAwLDkwMCw4ODksODg5LDg4OSw4NTcsODAwLDgwMCw3MTEsNzExLDcxMSw2NjYsNjU0LDYyNCw1OTMsNTY0LDUzNF0sCiAgICAgICAgInBheW1lbnRIaXN0U3RhcnREYXRlIjoiMjAyNTExMDEiLAogICAgICAgICJwYXltZW50SGlzdEVuZERhdGUiOiIyMDIyMTIwMSIsCiAgICAgICAgInZhbHVlT2ZDb2xsYXRlcmFsIjotMSwKICAgICAgICAiY3JlZGl0TGltaXQiOi0xLAogICAgICAgICJjYXNoTGltaXQiOi0xLAogICAgICAgICJyYXRlT2ZJbnRlcmVzdCI6LTEuMDAwMDAwLAogICAgICAgICJyZXBheW1lbnRUZW51cmUiOjMsCiAgICAgICAgIkVNSUFtb3VudCI6LTEsCiAgICAgICAgIndyaXR0ZW5PZmZBbXRUb3RhbCI6LTEsCiAgICAgICAgIndyaXR0ZW5PZmZBbXRQcmluY2lwYWwiOi0xLAogICAgICAgICJzZXR0bGVtZW50QW1vdW50IjotMSwKICAgICAgICAicGF5bWVudEZyZXF1ZW5jeSI6IjA1IiwKICAgICAgICAiYWN0dWFsUGF5bWVudEFtb3VudCI6LTEKICAgICAgfSx7CiAgICAgICAgInNlcmlhbE51bWJlciI6MjY4NzkzNTAxOSwKICAgICAgICAiZmlsZVNpbmNlRGF0ZSI6IjIwMjMxMDI1IiwKICAgICAgICAiYWNjb3VudE51bWJlciI6IjQ1OTcxMzU3OSIsCiAgICAgICAgImFjY291bnRUeXBlIjoiMDUiLAogICAgICAgICJtZW1iZXJLb2IiOiJCUCIsCiAgICAgICAgIm1lbWJlckNvZGUiOjMwODAwMDEsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkhERkMgQkFOSyIsCiAgICAgICAgIm93bmVyc2hpcEluZGljYXRvciI6IjEiLAogICAgICAgICJkYXRlT3BlbmVkIjoiMjAyMzA5MDkiLAogICAgICAgICJkYXRlT2ZMYXN0UGF5bWVudCI6IjIwMjUwMzI3IiwKICAgICAgICAicmVwb3J0ZWREYXRlIjoiMjAyNTExMjIiLAogICAgICAgICJoaWdoQ3JlZGl0QW1vdW50IjoxNjAwMCwKICAgICAgICAiY3VycmVudEJhbGFuY2UiOjEwMzM3LAogICAgICAgICJhbW91bnRPdmVyZHVlIjoxMDQ0NSwKICAgICAgICAicGF5bWVudEhpc3RvcnkiOls3NDcsNzI1LDY5NCw2NjQsNjMzLDYwMiw1NzIsNTQxLDUxMSw0ODAsNDUyLDQyMSwzOTAsMzYwLDMyOSwyOTksMjY4LDIzNywyMDcsMTc2LDE0NiwxMTUsODYsNTUsMjQsMCwwXSwKICAgICAgICAicGF5bWVudEhpc3RTdGFydERhdGUiOiIyMDI1MTEwMSIsCiAgICAgICAgInBheW1lbnRIaXN0RW5kRGF0ZSI6IjIwMjMwOTAxIiwKICAgICAgICAid3JpdHRlbk9mZkFuZFNldHRsZWRTdGF0dXMiOiIwMiIsCiAgICAgICAgInZhbHVlT2ZDb2xsYXRlcmFsIjotMSwKICAgICAgICAiY3JlZGl0TGltaXQiOi0xLAogICAgICAgICJjYXNoTGltaXQiOi0xLAogICAgICAgICJyYXRlT2ZJbnRlcmVzdCI6LTEuMDAwMDAwLAogICAgICAgICJyZXBheW1lbnRUZW51cmUiOi0xLAogICAgICAgICJFTUlBbW91bnQiOi0xLAogICAgICAgICJ3cml0dGVuT2ZmQW10VG90YWwiOjEwNDQ2LAogICAgICAgICJ3cml0dGVuT2ZmQW10UHJpbmNpcGFsIjoxMDMzNywKICAgICAgICAic2V0dGxlbWVudEFtb3VudCI6LTEsCiAgICAgICAgInBheW1lbnRGcmVxdWVuY3kiOiIwMyIsCiAgICAgICAgImFjdHVhbFBheW1lbnRBbW91bnQiOi0xCiAgICAgIH0sewogICAgICAgICJzZXJpYWxOdW1iZXIiOjMzMDQxODA2NDEsCiAgICAgICAgImZpbGVTaW5jZURhdGUiOiIyMDI0MTIwNyIsCiAgICAgICAgImFjY291bnROdW1iZXIiOiIzNTk2TVVMMDAwMDcyMDgiLAogICAgICAgICJhY2NvdW50VHlwZSI6IjA3IiwKICAgICAgICAibWVtYmVyS29iIjoiTkIiLAogICAgICAgICJtZW1iZXJDb2RlIjo3ODg5MDAwMSwKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiTVVUSE9PVE5BTiIsCiAgICAgICAgIm93bmVyc2hpcEluZGljYXRvciI6IjEiLAogICAgICAgICJkYXRlT3BlbmVkIjoiMjAyNDEwMjkiLAogICAgICAgICJkYXRlT2ZMYXN0UGF5bWVudCI6IjIwMjUwNzI5IiwKICAgICAgICAiZGF0ZUNsb3NlZCI6IjIwMjUwNzI5IiwKICAgICAgICAicmVwb3J0ZWREYXRlIjoiMjAyNTA4MTUiLAogICAgICAgICJoaWdoQ3JlZGl0QW1vdW50IjoyMTg1MCwKICAgICAgICAiY3VycmVudEJhbGFuY2UiOjAsCiAgICAgICAgImFtb3VudE92ZXJkdWUiOjAsCiAgICAgICAgInBheW1lbnRIaXN0b3J5IjpbMCwwLDAsMCwwLDAsMCwwLDAsMCwwXSwKICAgICAgICAicGF5bWVudEhpc3RTdGFydERhdGUiOiIyMDI1MDgwMSIsCiAgICAgICAgInBheW1lbnRIaXN0RW5kRGF0ZSI6IjIwMjQxMDAxIiwKICAgICAgICAidmFsdWVPZkNvbGxhdGVyYWwiOjIxODUwLAogICAgICAgICJ0eXBlT2ZDb2xsYXRlcmFsIjoiMDIiLAogICAgICAgICJjcmVkaXRMaW1pdCI6LTEsCiAgICAgICAgImNhc2hMaW1pdCI6LTEsCiAgICAgICAgInJhdGVPZkludGVyZXN0IjoyNC4wMDAwMDAsCiAgICAgICAgInJlcGF5bWVudFRlbnVyZSI6MTIsCiAgICAgICAgIkVNSUFtb3VudCI6LTEsCiAgICAgICAgIndyaXR0ZW5PZmZBbXRUb3RhbCI6LTEsCiAgICAgICAgIndyaXR0ZW5PZmZBbXRQcmluY2lwYWwiOi0xLAogICAgICAgICJzZXR0bGVtZW50QW1vdW50IjotMSwKICAgICAgICAiYWN0dWFsUGF5bWVudEFtb3VudCI6MjE4NTAKICAgICAgfSx7CiAgICAgICAgInNlcmlhbE51bWJlciI6MzMwNDE4MDYxOCwKICAgICAgICAiZmlsZVNpbmNlRGF0ZSI6IjIwMjQxMjA3IiwKICAgICAgICAiYWNjb3VudE51bWJlciI6IjM1OTZNVUwwMDAwNzIwOSIsCiAgICAgICAgImFjY291bnRUeXBlIjoiMDciLAogICAgICAgICJtZW1iZXJLb2IiOiJOQiIsCiAgICAgICAgIm1lbWJlckNvZGUiOjc4ODkwMDAxLAogICAgICAgICJtZW1iZXJTaG9ydE5hbWUiOiJNVVRIT09UTkFOIiwKICAgICAgICAib3duZXJzaGlwSW5kaWNhdG9yIjoiMSIsCiAgICAgICAgImRhdGVPcGVuZWQiOiIyMDI0MTAyOSIsCiAgICAgICAgImRhdGVPZkxhc3RQYXltZW50IjoiMjAyNTA3MjkiLAogICAgICAgICJkYXRlQ2xvc2VkIjoiMjAyNTA3MjkiLAogICAgICAgICJyZXBvcnRlZERhdGUiOiIyMDI1MDgxNSIsCiAgICAgICAgImhpZ2hDcmVkaXRBbW91bnQiOjIxMzUwLAogICAgICAgICJjdXJyZW50QmFsYW5jZSI6MCwKICAgICAgICAiYW1vdW50T3ZlcmR1ZSI6MCwKICAgICAgICAicGF5bWVudEhpc3RvcnkiOlswLDAsMCwwLDAsMCwwLDAsMCwwLDBdLAogICAgICAgICJwYXltZW50SGlzdFN0YXJ0RGF0ZSI6IjIwMjUwODAxIiwKICAgICAgICAicGF5bWVudEhpc3RFbmREYXRlIjoiMjAyNDEwMDEiLAogICAgICAgICJ2YWx1ZU9mQ29sbGF0ZXJhbCI6MjEzNTAsCiAgICAgICAgInR5cGVPZkNvbGxhdGVyYWwiOiIwMiIsCiAgICAgICAgImNyZWRpdExpbWl0IjotMSwKICAgICAgICAiY2FzaExpbWl0IjotMSwKICAgICAgICAicmF0ZU9mSW50ZXJlc3QiOjI0LjAwMDAwMCwKICAgICAgICAicmVwYXltZW50VGVudXJlIjoxMiwKICAgICAgICAiRU1JQW1vdW50IjotMSwKICAgICAgICAid3JpdHRlbk9mZkFtdFRvdGFsIjotMSwKICAgICAgICAid3JpdHRlbk9mZkFtdFByaW5jaXBhbCI6LTEsCiAgICAgICAgInNldHRsZW1lbnRBbW91bnQiOi0xLAogICAgICAgICJhY3R1YWxQYXltZW50QW1vdW50IjoyMTM1MAogICAgICB9LHsKICAgICAgICAic2VyaWFsTnVtYmVyIjoyNjAxMjc5OTM5LAogICAgICAgICJmaWxlU2luY2VEYXRlIjoiMjAyMzA4MTQiLAogICAgICAgICJhY2NvdW50TnVtYmVyIjoiMzU5Nk1VTDAwMDA2MTg2IiwKICAgICAgICAiYWNjb3VudFR5cGUiOiIwNyIsCiAgICAgICAgIm1lbWJlcktvYiI6Ik5CIiwKICAgICAgICAibWVtYmVyQ29kZSI6Nzg4OTAwMDEsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6Ik1VVEhPT1ROQU4iLAogICAgICAgICJvd25lcnNoaXBJbmRpY2F0b3IiOiIxIiwKICAgICAgICAiZGF0ZU9wZW5lZCI6IjIwMjMwNzMxIiwKICAgICAgICAiZGF0ZU9mTGFzdFBheW1lbnQiOiIyMDI0MTAyOSIsCiAgICAgICAgImRhdGVDbG9zZWQiOiIyMDI0MTAyOSIsCiAgICAgICAgInJlcG9ydGVkRGF0ZSI6IjIwMjQxMTE1IiwKICAgICAgICAiaGlnaENyZWRpdEFtb3VudCI6MTYyMDAsCiAgICAgICAgImN1cnJlbnRCYWxhbmNlIjowLAogICAgICAgICJhbW91bnRPdmVyZHVlIjowLAogICAgICAgICJwYXltZW50SGlzdG9yeSI6WzAsMCwwLDAsMCwwLDAsMCwwLDAsMCwwLDAsMCwwLDAsMF0sCiAgICAgICAgInBheW1lbnRIaXN0U3RhcnREYXRlIjoiMjAyNDExMDEiLAogICAgICAgICJwYXltZW50SGlzdEVuZERhdGUiOiIyMDIzMDcwMSIsCiAgICAgICAgInZhbHVlT2ZDb2xsYXRlcmFsIjoxNjIwMCwKICAgICAgICAidHlwZU9mQ29sbGF0ZXJhbCI6IjAyIiwKICAgICAgICAiY3JlZGl0TGltaXQiOi0xLAogICAgICAgICJjYXNoTGltaXQiOi0xLAogICAgICAgICJyYXRlT2ZJbnRlcmVzdCI6MjQuMDAwMDAwLAogICAgICAgICJyZXBheW1lbnRUZW51cmUiOjEyLAogICAgICAgICJFTUlBbW91bnQiOi0xLAogICAgICAgICJ3cml0dGVuT2ZmQW10VG90YWwiOi0xLAogICAgICAgICJ3cml0dGVuT2ZmQW10UHJpbmNpcGFsIjotMSwKICAgICAgICAic2V0dGxlbWVudEFtb3VudCI6LTEsCiAgICAgICAgImFjdHVhbFBheW1lbnRBbW91bnQiOjE2MjAwCiAgICAgIH0sewogICAgICAgICJzZXJpYWxOdW1iZXIiOjI1OTkxMTYxNDcsCiAgICAgICAgImZpbGVTaW5jZURhdGUiOiIyMDIzMDgxMyIsCiAgICAgICAgImFjY291bnROdW1iZXIiOiIzNTk2TVVMMDAwMDYxNzkiLAogICAgICAgICJhY2NvdW50VHlwZSI6IjA3IiwKICAgICAgICAibWVtYmVyS29iIjoiTkIiLAogICAgICAgICJtZW1iZXJDb2RlIjo3ODg5MDAwMSwKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiTVVUSE9PVE5BTiIsCiAgICAgICAgIm93bmVyc2hpcEluZGljYXRvciI6IjEiLAogICAgICAgICJkYXRlT3BlbmVkIjoiMjAyMzA3MjQiLAogICAgICAgICJkYXRlT2ZMYXN0UGF5bWVudCI6IjIwMjQxMDI5IiwKICAgICAgICAiZGF0ZUNsb3NlZCI6IjIwMjQxMDI5IiwKICAgICAgICAicmVwb3J0ZWREYXRlIjoiMjAyNDExMTUiLAogICAgICAgICJoaWdoQ3JlZGl0QW1vdW50IjoxNjUwMCwKICAgICAgICAiY3VycmVudEJhbGFuY2UiOjAsCiAgICAgICAgImFtb3VudE92ZXJkdWUiOjAsCiAgICAgICAgInBheW1lbnRIaXN0b3J5IjpbMCwwLDAsMCwwLDAsMCwwLDAsMCwwLDAsMCwwLDAsMCwwXSwKICAgICAgICAicGF5bWVudEhpc3RTdGFydERhdGUiOiIyMDI0MTEwMSIsCiAgICAgICAgInBheW1lbnRIaXN0RW5kRGF0ZSI6IjIwMjMwNzAxIiwKICAgICAgICAidmFsdWVPZkNvbGxhdGVyYWwiOjE2NjAwLAogICAgICAgICJ0eXBlT2ZDb2xsYXRlcmFsIjoiMDIiLAogICAgICAgICJjcmVkaXRMaW1pdCI6LTEsCiAgICAgICAgImNhc2hMaW1pdCI6LTEsCiAgICAgICAgInJhdGVPZkludGVyZXN0IjoyNC4wMDAwMDAsCiAgICAgICAgInJlcGF5bWVudFRlbnVyZSI6MTIsCiAgICAgICAgIkVNSUFtb3VudCI6LTEsCiAgICAgICAgIndyaXR0ZW5PZmZBbXRUb3RhbCI6LTEsCiAgICAgICAgIndyaXR0ZW5PZmZBbXRQcmluY2lwYWwiOi0xLAogICAgICAgICJzZXR0bGVtZW50QW1vdW50IjotMSwKICAgICAgICAiYWN0dWFsUGF5bWVudEFtb3VudCI6MTY1MDAKICAgICAgfSx7CiAgICAgICAgInNlcmlhbE51bWJlciI6MTgxMDU4NTYxMCwKICAgICAgICAiZmlsZVNpbmNlRGF0ZSI6IjIwMjExMDE0IiwKICAgICAgICAiYWNjb3VudE51bWJlciI6IkNSQkJEQzYwNzBJRDE3ODQ1NzA5IiwKICAgICAgICAiYWNjb3VudFR5cGUiOiIwNSIsCiAgICAgICAgIm1lbWJlcktvYiI6Ik5CIiwKICAgICAgICAibWVtYmVyQ29kZSI6NDcxOTAwMDEsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkpBTEFOQ0hFTUlDQUwiLAogICAgICAgICJvd25lcnNoaXBJbmRpY2F0b3IiOiIxIiwKICAgICAgICAiZGF0ZU9wZW5lZCI6IjIwMjEwNDMwIiwKICAgICAgICAiZGF0ZU9mTGFzdFBheW1lbnQiOiIyMDIxMTEyMiIsCiAgICAgICAgImRhdGVDbG9zZWQiOiIyMDIxMTEyMiIsCiAgICAgICAgInJlcG9ydGVkRGF0ZSI6IjIwMjExMTMwIiwKICAgICAgICAiaGlnaENyZWRpdEFtb3VudCI6MTAwMCwKICAgICAgICAiY3VycmVudEJhbGFuY2UiOjAsCiAgICAgICAgImFtb3VudE92ZXJkdWUiOjAsCiAgICAgICAgInBheW1lbnRIaXN0b3J5IjpbMCwxMjgsMTA3LDczLDY5XSwKICAgICAgICAicGF5bWVudEhpc3RTdGFydERhdGUiOiIyMDIxMTEwMSIsCiAgICAgICAgInBheW1lbnRIaXN0RW5kRGF0ZSI6IjIwMjEwNzAxIiwKICAgICAgICAidmFsdWVPZkNvbGxhdGVyYWwiOi0xLAogICAgICAgICJjcmVkaXRMaW1pdCI6LTEsCiAgICAgICAgImNhc2hMaW1pdCI6LTEsCiAgICAgICAgInJhdGVPZkludGVyZXN0IjowLjAwMDAwMCwKICAgICAgICAicmVwYXltZW50VGVudXJlIjoyLAogICAgICAgICJFTUlBbW91bnQiOi0xLAogICAgICAgICJ3cml0dGVuT2ZmQW10VG90YWwiOi0xLAogICAgICAgICJ3cml0dGVuT2ZmQW10UHJpbmNpcGFsIjotMSwKICAgICAgICAic2V0dGxlbWVudEFtb3VudCI6LTEsCiAgICAgICAgImFjdHVhbFBheW1lbnRBbW91bnQiOi0xCiAgICAgIH0sewogICAgICAgICJzZXJpYWxOdW1iZXIiOjE4MTAzNjYyMjQsCiAgICAgICAgImZpbGVTaW5jZURhdGUiOiIyMDIxMTAxNCIsCiAgICAgICAgImFjY291bnROdW1iZXIiOiJDUjI1NTk2MDBGSUQxNjQxMDc4NCIsCiAgICAgICAgImFjY291bnRUeXBlIjoiMDUiLAogICAgICAgICJtZW1iZXJLb2IiOiJOQiIsCiAgICAgICAgIm1lbWJlckNvZGUiOjQ3MTkwMDAxLAogICAgICAgICJtZW1iZXJTaG9ydE5hbWUiOiJKQUxBTkNIRU1JQ0FMIiwKICAgICAgICAib3duZXJzaGlwSW5kaWNhdG9yIjoiMSIsCiAgICAgICAgImRhdGVPcGVuZWQiOiIyMDIxMDMxNiIsCiAgICAgICAgImRhdGVPZkxhc3RQYXltZW50IjoiMjAyMjAzMjAiLAogICAgICAgICJkYXRlQ2xvc2VkIjoiMjAyMjAzMjAiLAogICAgICAgICJyZXBvcnRlZERhdGUiOiIyMDIyMDMzMSIsCiAgICAgICAgImhpZ2hDcmVkaXRBbW91bnQiOjEwMDAsCiAgICAgICAgImN1cnJlbnRCYWxhbmNlIjowLAogICAgICAgICJhbW91bnRPdmVyZHVlIjowLAogICAgICAgICJwYXltZW50SGlzdG9yeSI6WzAsLTIsMjMyLDIzMCwxNDUsMjI4LDIyOCwyMjUsMjI0XSwKICAgICAgICAicGF5bWVudEhpc3RTdGFydERhdGUiOiIyMDIyMDMwMSIsCiAgICAgICAgInBheW1lbnRIaXN0RW5kRGF0ZSI6IjIwMjEwNzAxIiwKICAgICAgICAidmFsdWVPZkNvbGxhdGVyYWwiOi0xLAogICAgICAgICJjcmVkaXRMaW1pdCI6LTEsCiAgICAgICAgImNhc2hMaW1pdCI6LTEsCiAgICAgICAgInJhdGVPZkludGVyZXN0IjotMS4wMDAwMDAsCiAgICAgICAgInJlcGF5bWVudFRlbnVyZSI6MywKICAgICAgICAiRU1JQW1vdW50IjotMSwKICAgICAgICAid3JpdHRlbk9mZkFtdFRvdGFsIjotMSwKICAgICAgICAid3JpdHRlbk9mZkFtdFByaW5jaXBhbCI6LTEsCiAgICAgICAgInNldHRsZW1lbnRBbW91bnQiOi0xLAogICAgICAgICJhY3R1YWxQYXltZW50QW1vdW50IjotMQogICAgICB9LHsKICAgICAgICAic2VyaWFsTnVtYmVyIjoxODEwODQ0ODM3LAogICAgICAgICJmaWxlU2luY2VEYXRlIjoiMjAyMTEwMTQiLAogICAgICAgICJhY2NvdW50TnVtYmVyIjoiQ1IyMUZCNjBDMUlEMTU2MjA3NDUiLAogICAgICAgICJhY2NvdW50VHlwZSI6IjA1IiwKICAgICAgICAibWVtYmVyS29iIjoiTkIiLAogICAgICAgICJtZW1iZXJDb2RlIjo0NzE5MDAwMSwKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiSkFMQU5DSEVNSUNBTCIsCiAgICAgICAgIm93bmVyc2hpcEluZGljYXRvciI6IjEiLAogICAgICAgICJkYXRlT3BlbmVkIjoiMjAyMTAyMjAiLAogICAgICAgICJkYXRlT2ZMYXN0UGF5bWVudCI6IjIwMjEwNzAyIiwKICAgICAgICAiZGF0ZUNsb3NlZCI6IjIwMjEwNzAyIiwKICAgICAgICAicmVwb3J0ZWREYXRlIjoiMjAyMTA3MzEiLAogICAgICAgICJoaWdoQ3JlZGl0QW1vdW50IjoxMDAwLAogICAgICAgICJjdXJyZW50QmFsYW5jZSI6MCwKICAgICAgICAiYW1vdW50T3ZlcmR1ZSI6MCwKICAgICAgICAicGF5bWVudEhpc3RvcnkiOlswXSwKICAgICAgICAicGF5bWVudEhpc3RTdGFydERhdGUiOiIyMDIxMDcwMSIsCiAgICAgICAgInBheW1lbnRIaXN0RW5kRGF0ZSI6IjIwMjEwNzAxIiwKICAgICAgICAidmFsdWVPZkNvbGxhdGVyYWwiOi0xLAogICAgICAgICJjcmVkaXRMaW1pdCI6LTEsCiAgICAgICAgImNhc2hMaW1pdCI6LTEsCiAgICAgICAgInJhdGVPZkludGVyZXN0IjotMS4wMDAwMDAsCiAgICAgICAgInJlcGF5bWVudFRlbnVyZSI6MywKICAgICAgICAiRU1JQW1vdW50IjotMSwKICAgICAgICAid3JpdHRlbk9mZkFtdFRvdGFsIjotMSwKICAgICAgICAid3JpdHRlbk9mZkFtdFByaW5jaXBhbCI6LTEsCiAgICAgICAgInNldHRsZW1lbnRBbW91bnQiOi0xLAogICAgICAgICJhY3R1YWxQYXltZW50QW1vdW50IjotMQogICAgICB9LHsKICAgICAgICAic2VyaWFsTnVtYmVyIjoxODEwNzE4MzY5LAogICAgICAgICJmaWxlU2luY2VEYXRlIjoiMjAyMTEwMTQiLAogICAgICAgICJhY2NvdW50TnVtYmVyIjoiQ1I2NkFBNjA3OElEMTU2MjAzNDIiLAogICAgICAgICJhY2NvdW50VHlwZSI6IjA1IiwKICAgICAgICAibWVtYmVyS29iIjoiTkIiLAogICAgICAgICJtZW1iZXJDb2RlIjo0NzE5MDAwMSwKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiSkFMQU5DSEVNSUNBTCIsCiAgICAgICAgIm93bmVyc2hpcEluZGljYXRvciI6IjEiLAogICAgICAgICJkYXRlT3BlbmVkIjoiMjAyMTAyMjAiLAogICAgICAgICJkYXRlT2ZMYXN0UGF5bWVudCI6IjIwMjExMjIzIiwKICAgICAgICAiZGF0ZUNsb3NlZCI6IjIwMjExMjIzIiwKICAgICAgICAicmVwb3J0ZWREYXRlIjoiMjAyMTEyMzEiLAogICAgICAgICJoaWdoQ3JlZGl0QW1vdW50IjoxMDAwLAogICAgICAgICJjdXJyZW50QmFsYW5jZSI6MCwKICAgICAgICAiYW1vdW50T3ZlcmR1ZSI6MCwKICAgICAgICAicGF5bWVudEhpc3RvcnkiOlswLDIwMCwxODYsMTY0LDEzMCwxMjZdLAogICAgICAgICJwYXltZW50SGlzdFN0YXJ0RGF0ZSI6IjIwMjExMjAxIiwKICAgICAgICAicGF5bWVudEhpc3RFbmREYXRlIjoiMjAyMTA3MDEiLAogICAgICAgICJ2YWx1ZU9mQ29sbGF0ZXJhbCI6LTEsCiAgICAgICAgImNyZWRpdExpbWl0IjotMSwKICAgICAgICAiY2FzaExpbWl0IjotMSwKICAgICAgICAicmF0ZU9mSW50ZXJlc3QiOi0xLjAwMDAwMCwKICAgICAgICAicmVwYXltZW50VGVudXJlIjozLAogICAgICAgICJFTUlBbW91bnQiOi0xLAogICAgICAgICJ3cml0dGVuT2ZmQW10VG90YWwiOi0xLAogICAgICAgICJ3cml0dGVuT2ZmQW10UHJpbmNpcGFsIjotMSwKICAgICAgICAic2V0dGxlbWVudEFtb3VudCI6LTEsCiAgICAgICAgImFjdHVhbFBheW1lbnRBbW91bnQiOi0xCiAgICAgIH1dLAogICAgICAiaW5xdWlyeSI6W3sKICAgICAgICAiZW5xQ29udHJvbE51bSI6OTgwNjkzNDgyMywKICAgICAgICAiZGF0ZU9mSW5xdWlyeSI6IjIwMjUxMDIzIiwKICAgICAgICAiaW5xdWlyeVB1cnBvc2UiOiIxMyIsCiAgICAgICAgImlucXVpcnlBbW91bnQiOjEyNTAwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6NDY2LAogICAgICAgICJpbnF1aXJ5UnVsZXNJZCI6MTAwMCwKICAgICAgICAibWVtYmVyS29iIjoiTkIiLAogICAgICAgICJtZW1iZXJDb2RlIjo5NTUwOTk5OSwKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiU01BUlRQUklTIgogICAgICB9LHsKICAgICAgICAiZW5xQ29udHJvbE51bSI6OTY2NDIzOTM0MSwKICAgICAgICAiZGF0ZU9mSW5xdWlyeSI6IjIwMjUwOTI1IiwKICAgICAgICAiaW5xdWlyeVB1cnBvc2UiOiIxMyIsCiAgICAgICAgImlucXVpcnlBbW91bnQiOjk0Mzc1LAogICAgICAgICJzZXJ2aWNlQ29kZUlkIjowLAogICAgICAgICJpbnF1aXJ5UnVsZXNJZCI6MTAwMCwKICAgICAgICAibWVtYmVyS29iIjoiQlAiLAogICAgICAgICJtZW1iZXJDb2RlIjozMzY5OTc3LAogICAgICAgICJtZW1iZXJTaG9ydE5hbWUiOiJJREZDIEZJUlNUIEJBTksiCiAgICAgIH0sewogICAgICAgICJlbnFDb250cm9sTnVtIjo4NTQ1MDAyOTA5LAogICAgICAgICJkYXRlT2ZJbnF1aXJ5IjoiMjAyNDEyMzAiLAogICAgICAgICJpbnF1aXJ5UHVycG9zZSI6IjEwIiwKICAgICAgICAiaW5xdWlyeUFtb3VudCI6MTAwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6MCwKICAgICAgICAiaW5xdWlyeVJ1bGVzSWQiOjEwMDAsCiAgICAgICAgIm1lbWJlcktvYiI6IkJQIiwKICAgICAgICAibWVtYmVyQ29kZSI6MzI1Nzc3NywKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiUkJMIEJBTksiCiAgICAgIH0sewogICAgICAgICJlbnFDb250cm9sTnVtIjo4MjAwNjAyMDYzLAogICAgICAgICJkYXRlT2ZJbnF1aXJ5IjoiMjAyNDEwMDYiLAogICAgICAgICJpbnF1aXJ5UHVycG9zZSI6IjEwIiwKICAgICAgICAiaW5xdWlyeUFtb3VudCI6MTAwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6MCwKICAgICAgICAiaW5xdWlyeVJ1bGVzSWQiOjEwMDAsCiAgICAgICAgIm1lbWJlcktvYiI6IkJQIiwKICAgICAgICAibWVtYmVyQ29kZSI6MzA4OTU4OCwKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiSERGQyBCQU5LIgogICAgICB9LHsKICAgICAgICAiZW5xQ29udHJvbE51bSI6NjkzNjIwOTgyMiwKICAgICAgICAiZGF0ZU9mSW5xdWlyeSI6IjIwMjMxMjI1IiwKICAgICAgICAiaW5xdWlyeVB1cnBvc2UiOiIxMCIsCiAgICAgICAgImlucXVpcnlBbW91bnQiOjEwMDAwLAogICAgICAgICJzZXJ2aWNlQ29kZUlkIjo1OSwKICAgICAgICAiaW5xdWlyeVJ1bGVzSWQiOjEwMDAsCiAgICAgICAgIm1lbWJlcktvYiI6IlBDIiwKICAgICAgICAibWVtYmVyQ29kZSI6NjUwMjk5ODgsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IlNCSSBDQVJEIgogICAgICB9LHsKICAgICAgICAiZW5xQ29udHJvbE51bSI6Njg2ODk1Mzk2NiwKICAgICAgICAiZGF0ZU9mSW5xdWlyeSI6IjIwMjMxMjExIiwKICAgICAgICAiaW5xdWlyeVB1cnBvc2UiOiIwNSIsCiAgICAgICAgImlucXVpcnlBbW91bnQiOjIwMDAwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6NDM5LAogICAgICAgICJpbnF1aXJ5UnVsZXNJZCI6MTAwNiwKICAgICAgICAibWVtYmVyS29iIjoiTkIiLAogICAgICAgICJtZW1iZXJDb2RlIjo3NTgyOTk4OCwKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiRUFSTFlTQUxBUlkiCiAgICAgIH0sewogICAgICAgICJlbnFDb250cm9sTnVtIjo2ODE2NDQ5MjkzLAogICAgICAgICJkYXRlT2ZJbnF1aXJ5IjoiMjAyMzExMzAiLAogICAgICAgICJpbnF1aXJ5UHVycG9zZSI6IjA2IiwKICAgICAgICAiaW5xdWlyeUFtb3VudCI6NTAwMDAsCiAgICAgICAgInNlcnZpY2VDb2RlSWQiOjAsCiAgICAgICAgImlucXVpcnlSdWxlc0lkIjoxMDAwLAogICAgICAgICJtZW1iZXJLb2IiOiJOQiIsCiAgICAgICAgIm1lbWJlckNvZGUiOjY2ODMxMDAzLAogICAgICAgICJtZW1iZXJTaG9ydE5hbWUiOiJETUlGSU5BTkNFIgogICAgICB9LHsKICAgICAgICAiZW5xQ29udHJvbE51bSI6Njc1NjgyMjMxNywKICAgICAgICAiZGF0ZU9mSW5xdWlyeSI6IjIwMjMxMTE3IiwKICAgICAgICAiaW5xdWlyeVB1cnBvc2UiOiIwMCIsCiAgICAgICAgImlucXVpcnlBbW91bnQiOjE1MDAwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6MCwKICAgICAgICAiaW5xdWlyeVJ1bGVzSWQiOjEwMDAsCiAgICAgICAgIm1lbWJlcktvYiI6Ik5CIiwKICAgICAgICAibWVtYmVyQ29kZSI6NjYwMzYyNTUsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkJBSkFKIEZJTiBMVEQiCiAgICAgIH0sewogICAgICAgICJlbnFDb250cm9sTnVtIjo2NzIxMjQ0NzgzLAogICAgICAgICJkYXRlT2ZJbnF1aXJ5IjoiMjAyMzExMDkiLAogICAgICAgICJpbnF1aXJ5UHVycG9zZSI6IjA2IiwKICAgICAgICAiaW5xdWlyeUFtb3VudCI6NTAwMDAsCiAgICAgICAgInNlcnZpY2VDb2RlSWQiOjAsCiAgICAgICAgImlucXVpcnlSdWxlc0lkIjoxMDAwLAogICAgICAgICJtZW1iZXJLb2IiOiJOQiIsCiAgICAgICAgIm1lbWJlckNvZGUiOjY2ODMxMDAzLAogICAgICAgICJtZW1iZXJTaG9ydE5hbWUiOiJETUlGSU5BTkNFIgogICAgICB9LHsKICAgICAgICAiZW5xQ29udHJvbE51bSI6NjY0NTE3MDYzNSwKICAgICAgICAiZGF0ZU9mSW5xdWlyeSI6IjIwMjMxMDI1IiwKICAgICAgICAiaW5xdWlyeVB1cnBvc2UiOiIxMCIsCiAgICAgICAgImlucXVpcnlBbW91bnQiOjEwMDAsCiAgICAgICAgInNlcnZpY2VDb2RlSWQiOjAsCiAgICAgICAgImlucXVpcnlSdWxlc0lkIjoxMDAwLAogICAgICAgICJtZW1iZXJLb2IiOiJCUCIsCiAgICAgICAgIm1lbWJlckNvZGUiOjMwODk1ODgsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkhERkMgQkFOSyIKICAgICAgfSx7CiAgICAgICAgImVucUNvbnRyb2xOdW0iOjY2MjY5MDQyMTAsCiAgICAgICAgImRhdGVPZklucXVpcnkiOiIyMDIzMTAyMSIsCiAgICAgICAgImlucXVpcnlQdXJwb3NlIjoiMTAiLAogICAgICAgICJpbnF1aXJ5QW1vdW50IjoxMDAwLAogICAgICAgICJzZXJ2aWNlQ29kZUlkIjowLAogICAgICAgICJpbnF1aXJ5UnVsZXNJZCI6MTAwMCwKICAgICAgICAibWVtYmVyS29iIjoiQlAiLAogICAgICAgICJtZW1iZXJDb2RlIjozMDg5NTg4LAogICAgICAgICJtZW1iZXJTaG9ydE5hbWUiOiJIREZDIEJBTksiCiAgICAgIH0sewogICAgICAgICJlbnFDb250cm9sTnVtIjo2NTg2ODc2NzYzLAogICAgICAgICJkYXRlT2ZJbnF1aXJ5IjoiMjAyMzEwMTMiLAogICAgICAgICJpbnF1aXJ5UHVycG9zZSI6IjEwIiwKICAgICAgICAiaW5xdWlyeUFtb3VudCI6MTAwMDAsCiAgICAgICAgInNlcnZpY2VDb2RlSWQiOjAsCiAgICAgICAgImlucXVpcnlSdWxlc0lkIjoxMDAwLAogICAgICAgICJtZW1iZXJLb2IiOiJCUCIsCiAgICAgICAgIm1lbWJlckNvZGUiOjMyOTk5ODgsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkFYSVMgQkFOSyIKICAgICAgfSx7CiAgICAgICAgImVucUNvbnRyb2xOdW0iOjY1MjkzMzQxMTQsCiAgICAgICAgImRhdGVPZklucXVpcnkiOiIyMDIzMTAwMiIsCiAgICAgICAgImlucXVpcnlQdXJwb3NlIjoiMTAiLAogICAgICAgICJpbnF1aXJ5QW1vdW50Ijo1MDAwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6MCwKICAgICAgICAiaW5xdWlyeVJ1bGVzSWQiOjEwMDAsCiAgICAgICAgIm1lbWJlcktvYiI6IlBDIiwKICAgICAgICAibWVtYmVyQ29kZSI6NjUwMTY2NzcsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkJPQiBGSU5BTkNJQUwiCiAgICAgIH0sewogICAgICAgICJlbnFDb250cm9sTnVtIjo2NTI2OTI2MjUxLAogICAgICAgICJkYXRlT2ZJbnF1aXJ5IjoiMjAyMzEwMDIiLAogICAgICAgICJpbnF1aXJ5UHVycG9zZSI6IjEwIiwKICAgICAgICAiaW5xdWlyeUFtb3VudCI6MTAwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6MCwKICAgICAgICAiaW5xdWlyeVJ1bGVzSWQiOjEwMDAsCiAgICAgICAgIm1lbWJlcktvYiI6IkJQIiwKICAgICAgICAibWVtYmVyQ29kZSI6MzA4OTU4OCwKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiSERGQyBCQU5LIgogICAgICB9LHsKICAgICAgICAiZW5xQ29udHJvbE51bSI6NjQzMDUyMjE3NiwKICAgICAgICAiZGF0ZU9mSW5xdWlyeSI6IjIwMjMwOTEyIiwKICAgICAgICAiaW5xdWlyeVB1cnBvc2UiOiIxMCIsCiAgICAgICAgImlucXVpcnlBbW91bnQiOjEwMDAwLAogICAgICAgICJzZXJ2aWNlQ29kZUlkIjo1OSwKICAgICAgICAiaW5xdWlyeVJ1bGVzSWQiOjEwMDAsCiAgICAgICAgIm1lbWJlcktvYiI6IlBDIiwKICAgICAgICAibWVtYmVyQ29kZSI6NjUwMjk5ODgsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IlNCSSBDQVJEIgogICAgICB9LHsKICAgICAgICAiZW5xQ29udHJvbE51bSI6NjM5MTAwMzU4NSwKICAgICAgICAiZGF0ZU9mSW5xdWlyeSI6IjIwMjMwOTA0IiwKICAgICAgICAiaW5xdWlyeVB1cnBvc2UiOiIwNiIsCiAgICAgICAgImlucXVpcnlBbW91bnQiOjYxNDkwLAogICAgICAgICJzZXJ2aWNlQ29kZUlkIjowLAogICAgICAgICJpbnF1aXJ5UnVsZXNJZCI6MTAwMCwKICAgICAgICAibWVtYmVyS29iIjoiTkIiLAogICAgICAgICJtZW1iZXJDb2RlIjo2NjAzODg4OSwKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiQkFKQUogRklOIExURCIKICAgICAgfSx7CiAgICAgICAgImVucUNvbnRyb2xOdW0iOjYxNTQ1Nzg5NjAsCiAgICAgICAgImRhdGVPZklucXVpcnkiOiIyMDIzMDcxOCIsCiAgICAgICAgImlucXVpcnlQdXJwb3NlIjoiMDYiLAogICAgICAgICJpbnF1aXJ5QW1vdW50IjoyMDAwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6MCwKICAgICAgICAiaW5xdWlyeVJ1bGVzSWQiOjEwMDAsCiAgICAgICAgIm1lbWJlcktvYiI6Ik5CIiwKICAgICAgICAibWVtYmVyQ29kZSI6NjYwMzYzMzAsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkJBSkFKIEZJTiBMVEQiCiAgICAgIH0sewogICAgICAgICJlbnFDb250cm9sTnVtIjo1OTM0ODk5MDQzLAogICAgICAgICJkYXRlT2ZJbnF1aXJ5IjoiMjAyMzA2MDIiLAogICAgICAgICJpbnF1aXJ5UHVycG9zZSI6IjEwIiwKICAgICAgICAiaW5xdWlyeUFtb3VudCI6MTAwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6MCwKICAgICAgICAiaW5xdWlyeVJ1bGVzSWQiOjEwMDAsCiAgICAgICAgIm1lbWJlcktvYiI6IkJQIiwKICAgICAgICAibWVtYmVyQ29kZSI6MzA4OTU4OCwKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiSERGQyBCQU5LIgogICAgICB9LHsKICAgICAgICAiZW5xQ29udHJvbE51bSI6NTU2NTYyNzk2MywKICAgICAgICAiZGF0ZU9mSW5xdWlyeSI6IjIwMjMwMzA4IiwKICAgICAgICAiaW5xdWlyeVB1cnBvc2UiOiIwNSIsCiAgICAgICAgImlucXVpcnlBbW91bnQiOjI1MDAwLAogICAgICAgICJzZXJ2aWNlQ29kZUlkIjotMSwKICAgICAgICAiaW5xdWlyeVJ1bGVzSWQiOjEwMDAsCiAgICAgICAgIm1lbWJlcktvYiI6Ik5CIiwKICAgICAgICAibWVtYmVyQ29kZSI6NjYwMzYzMzAsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkJBSkFKIEZJTiBMVEQiCiAgICAgIH0sewogICAgICAgICJlbnFDb250cm9sTnVtIjo1NTU1MjQ3NzA0LAogICAgICAgICJkYXRlT2ZJbnF1aXJ5IjoiMjAyMzAzMDUiLAogICAgICAgICJpbnF1aXJ5UHVycG9zZSI6IjEwIiwKICAgICAgICAiaW5xdWlyeUFtb3VudCI6MTAwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6LTEsCiAgICAgICAgImlucXVpcnlSdWxlc0lkIjoxMDAwLAogICAgICAgICJtZW1iZXJLb2IiOiJCUCIsCiAgICAgICAgIm1lbWJlckNvZGUiOjMwODk1ODgsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkhERkMgQkFOSyIKICAgICAgfSx7CiAgICAgICAgImVucUNvbnRyb2xOdW0iOjUzMTcxNjc1OTcsCiAgICAgICAgImRhdGVPZklucXVpcnkiOiIyMDIyMTIyOCIsCiAgICAgICAgImlucXVpcnlQdXJwb3NlIjoiMTAiLAogICAgICAgICJpbnF1aXJ5QW1vdW50IjoxMDAwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6LTEsCiAgICAgICAgImlucXVpcnlSdWxlc0lkIjoxMDAwLAogICAgICAgICJtZW1iZXJLb2IiOiJCUCIsCiAgICAgICAgIm1lbWJlckNvZGUiOjMyOTk5ODgsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkFYSVMgQkFOSyIKICAgICAgfSx7CiAgICAgICAgImVucUNvbnRyb2xOdW0iOjUwMjkyODAxNzUsCiAgICAgICAgImRhdGVPZklucXVpcnkiOiIyMDIyMDkyNCIsCiAgICAgICAgImlucXVpcnlQdXJwb3NlIjoiMDYiLAogICAgICAgICJpbnF1aXJ5QW1vdW50IjoxMDAwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6LTEsCiAgICAgICAgImlucXVpcnlSdWxlc0lkIjoxMDAwLAogICAgICAgICJtZW1iZXJLb2IiOiJCUCIsCiAgICAgICAgIm1lbWJlckNvZGUiOjMzNjg4ODgsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IklERkMgRklSU1QgQkFOSyIKICAgICAgfSx7CiAgICAgICAgImVucUNvbnRyb2xOdW0iOjUwMDg1ODgwODksCiAgICAgICAgImRhdGVPZklucXVpcnkiOiIyMDIyMDkxOCIsCiAgICAgICAgImlucXVpcnlQdXJwb3NlIjoiMTAiLAogICAgICAgICJpbnF1aXJ5QW1vdW50IjoxMDAwLAogICAgICAgICJzZXJ2aWNlQ29kZUlkIjotMSwKICAgICAgICAiaW5xdWlyeVJ1bGVzSWQiOjEwMDAsCiAgICAgICAgIm1lbWJlcktvYiI6IkJQIiwKICAgICAgICAibWVtYmVyQ29kZSI6MzA4MzM0NCwKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiSERGQyBCQU5LIgogICAgICB9LHsKICAgICAgICAiZW5xQ29udHJvbE51bSI6NDY4OTcwMzk5NiwKICAgICAgICAiZGF0ZU9mSW5xdWlyeSI6IjIwMjIwNjAzIiwKICAgICAgICAiaW5xdWlyeVB1cnBvc2UiOiIxMCIsCiAgICAgICAgImlucXVpcnlBbW91bnQiOjEwMCwKICAgICAgICAic2VydmljZUNvZGVJZCI6LTEsCiAgICAgICAgImlucXVpcnlSdWxlc0lkIjoxMDAwLAogICAgICAgICJtZW1iZXJLb2IiOiJQQyIsCiAgICAgICAgIm1lbWJlckNvZGUiOjY1MDI4ODg4LAogICAgICAgICJtZW1iZXJTaG9ydE5hbWUiOiJTQkkgQ0FSRCIKICAgICAgfSx7CiAgICAgICAgImVucUNvbnRyb2xOdW0iOjQ2NTAyMTcyNDcsCiAgICAgICAgImRhdGVPZklucXVpcnkiOiIyMDIyMDUxOSIsCiAgICAgICAgImlucXVpcnlQdXJwb3NlIjoiMDUiLAogICAgICAgICJpbnF1aXJ5QW1vdW50Ijo1MDAwLAogICAgICAgICJzZXJ2aWNlQ29kZUlkIjotMSwKICAgICAgICAiaW5xdWlyeVJ1bGVzSWQiOjEwMDAsCiAgICAgICAgIm1lbWJlcktvYiI6Ik5CIiwKICAgICAgICAibWVtYmVyQ29kZSI6NzczMzg4ODgsCiAgICAgICAgIm1lbWJlclNob3J0TmFtZSI6IkNIQUlSSURTUEwiCiAgICAgIH0sewogICAgICAgICJlbnFDb250cm9sTnVtIjo0NTU3NDQxMjIwLAogICAgICAgICJkYXRlT2ZJbnF1aXJ5IjoiMjAyMjA0MTIiLAogICAgICAgICJpbnF1aXJ5UHVycG9zZSI6IjA1IiwKICAgICAgICAiaW5xdWlyeUFtb3VudCI6MSwKICAgICAgICAic2VydmljZUNvZGVJZCI6LTEsCiAgICAgICAgImlucXVpcnlSdWxlc0lkIjoxMDAwLAogICAgICAgICJtZW1iZXJLb2IiOiJOQiIsCiAgICAgICAgIm1lbWJlckNvZGUiOjcyMDE4ODg4LAogICAgICAgICJtZW1iZXJTaG9ydE5hbWUiOiJQQVlVRklOQU4iCiAgICAgIH0sewogICAgICAgICJlbnFDb250cm9sTnVtIjo0NTU1OTU1Njk4LAogICAgICAgICJkYXRlT2ZJbnF1aXJ5IjoiMjAyMjA0MTIiLAogICAgICAgICJpbnF1aXJ5UHVycG9zZSI6IjA1IiwKICAgICAgICAiaW5xdWlyeUFtb3VudCI6MzAwMDAsCiAgICAgICAgInNlcnZpY2VDb2RlSWQiOi0xLAogICAgICAgICJpbnF1aXJ5UnVsZXNJZCI6MTAwMCwKICAgICAgICAibWVtYmVyS29iIjoiTkIiLAogICAgICAgICJtZW1iZXJDb2RlIjo3NDYzODg4OCwKICAgICAgICAibWVtYmVyU2hvcnROYW1lIjoiQVBPTExPRklMIgogICAgICB9XSwKICAgICAgImNkciI6ewogICAgICB9LAogICAgICAiZW1wbG95bWVudCI6ewogICAgICAgICJzZXJpYWxOdW1iZXIiOjI2ODc5MzUwMTksCiAgICAgICAgImFjY291bnRUeXBlIjoiMDUiLAogICAgICAgICJyZXBvcnRlZERhdGUiOiIyMDI1MDUxNSIsCiAgICAgICAgIm9jY3VwYXRpb25Db2RlIjoiMDEiCiAgICAgIH0sCiAgICAgICJzY29yZSI6IlNDMTBDSUJJTFRVU0MzMDEwMjA4MDIwMjEwMDMwODA2MTIyMDI1MDQwNTAwNjUzMDUwMjAwMDYwMjAwMDcwMjAwMDgwMjAwMDkwMjAwMTAwMjAwMTEwMjAwMTMwMjAwMTQwMjAwMjUwMjAzMjYwMjA4MjcwMjA3MjgwMjAyMjkwMjA0NzUwNTAwMDAwOTAxMTEwMDE5OTcxMTA5IgogICAgfV0sCiAgICAiZXJyb3IiOltdCiAgfQp9"
+                  }
+                },
+                "Borrower": {
+                  "Birth": {
+                    "age": "0",
+                    "date": "2000-08-03+05:30",
+                    "Source": {
+                      "Bureau": {
+                        "rank": "100000",
+                        "symbol": "CIBIL",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "Locale": "en_IN",
+                      "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                      "BorrowerKey": "4505007152",
+                      "InquiryDate": "2025-12-06+05:30"
+                    },
+                    "BirthDate": {
+                      "day": "3",
+                      "year": "2000",
+                      "month": "8"
+                    },
+                    "partitionSet": "0"
+                  },
+                  "Gender": "Male",
+                  "Employer": {
+                    "name": "",
+                    "Source": {
+                      "Bureau": {
+                        "rank": "100000",
+                        "symbol": "CIBIL",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "Locale": "en_IN",
+                      "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                      "BorrowerKey": "4505007152",
+                      "InquiryDate": "2025-12-06+05:30"
+                    },
+                    "account": "05",
+                    "dateReported": "2025-05-15+05:30",
+                    "partitionSet": "0",
+                    "serialNumber": "2687935019",
+                    "CreditAddress": {
+                      "City": "",
+                      "Region": "",
+                      "PostalCode": "",
+                      "AddressType": "",
+                      "StreetAddress": ""
+                    },
+                    "OccupationCode": {
+                      "rank": "100000",
+                      "symbol": "01",
+                      "description": "Salaried",
+                      "abbreviation": ""
+                    },
+                    "NetGrossIndicator": "",
+                    "IncomeFreqIndicator": ""
+                  },
+                  "CreditScore": {
+                    "Source": {
+                      "Bureau": {
+                        "rank": "100000",
+                        "symbol": "CIBIL",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "Locale": "en_IN",
+                      "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                      "BorrowerKey": "4505007152",
+                      "InquiryDate": "2025-12-06+05:30"
+                    },
+                    "riskScore": "653",
+                    "scoreName": "CIBILTransUnionScore3",
+                    "NoScoreReason": {
+                      "rank": "100000",
+                      "symbol": "",
+                      "description": "",
+                      "abbreviation": ""
+                    },
+                    "populationRank": "20",
+                    "CreditScoreModel": {
+                      "rank": "100000",
+                      "symbol": "CIBILTUSC3",
+                      "description": "",
+                      "abbreviation": ""
+                    },
+                    "CreditScoreFactor": [
+                      {
+                        "Factor": {
+                          "rank": "100000",
+                          "symbol": "03",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "FactorText": [
+                          "explain: One of the factors your CIBIL Score depends on is the timely payments you make towards your outstanding loans and credit cards. If you have missed a payment in the last 36 months, it will lead to your account being delinquent. Any delinquency will have a negative impact on your CIBIL Score. One way to improve your CIBIL Score is to make your payments before/by the due date. This will prevent your account from getting delinquent and will subsequently have a positive impact on your CIBIL Score.",
+                          "factor: One of the factors your CIBIL Score depends on is the timely payments you make towards your outstanding loans and credit cards. If you have missed a payment in the last 36 months, it will lead to your account being delinquent. Any delinquency will have a negative impact on your CIBIL Score. One way to improve your CIBIL Score is to make your payments before/by the due date. This will prevent your account from getting delinquent and will subsequently have a positive impact on your CIBIL Score."
+                        ],
+                        "bureauCode": "03"
+                      },
+                      {
+                        "Factor": {
+                          "rank": "100000",
+                          "symbol": "08",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "FactorText": [
+                          "explain: One of the factors your CIBIL Score depends on is the timely payments you make towards your outstanding loans and credit cards. If you have missed a payment for more than 91 days in the last 36 months, your account will be tagged as severely delinquent. Any severe delinquency will have a negative impact on your CIBIL Score even further. One way to improve your CIBIL Score is to make your payments before/by the due date. This will prevent your account from getting delinquent and will subsequently have a positive impact on your CIBIL Score.",
+                          "factor: One of the factors your CIBIL Score depends on is the timely payments you make towards your outstanding loans and credit cards. If you have missed a payment for more than 91 days in the last 36 months, your account will be tagged as severely delinquent. Any severe delinquency will have a negative impact on your CIBIL Score even further. One way to improve your CIBIL Score is to make your payments before/by the due date. This will prevent your account from getting delinquent and will subsequently have a positive impact on your CIBIL Score."
+                        ],
+                        "bureauCode": "08"
+                      },
+                      {
+                        "Factor": {
+                          "rank": "100000",
+                          "symbol": "07",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "FactorText": [
+                          "explain: One of the factors your CIBIL Score depends on is the timely payments you make towards your outstanding loans and credit cards. If you have missed a payment in the last 36 months, it will lead to your account being delinquent. Any delinquency will have a negative impact on your CIBIL Score. One way to improve your CIBIL Score is to make your payments before/by the due date. This will prevent your account from getting delinquent and will subsequently have a positive impact on your CIBIL Score.",
+                          "factor: One of the factors your CIBIL Score depends on is the timely payments you make towards your outstanding loans and credit cards. If you have missed a payment in the last 36 months, it will lead to your account being delinquent. Any delinquency will have a negative impact on your CIBIL Score. One way to improve your CIBIL Score is to make your payments before/by the due date. This will prevent your account from getting delinquent and will subsequently have a positive impact on your CIBIL Score."
+                        ],
+                        "bureauCode": "07"
+                      },
+                      {
+                        "Factor": {
+                          "rank": "100000",
+                          "symbol": "02",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "FactorText": [
+                          "explain: One of the factors your CIBIL Score depends on is the timely payments you make towards your outstanding loans and credit cards. If you have missed a payment in the last 36 months, it will lead to your account being delinquent. Any delinquency will have a negative impact on your CIBIL Score. One way to improve your CIBIL Score is to make your payments before/by the due date. This will prevent your account from getting delinquent and will subsequently have a positive impact on your CIBIL Score.",
+                          "factor: One of the factors your CIBIL Score depends on is the timely payments you make towards your outstanding loans and credit cards. If you have missed a payment in the last 36 months, it will lead to your account being delinquent. Any delinquency will have a negative impact on your CIBIL Score. One way to improve your CIBIL Score is to make your payments before/by the due date. This will prevent your account from getting delinquent and will subsequently have a positive impact on your CIBIL Score."
+                        ],
+                        "bureauCode": "02"
+                      },
+                      {
+                        "Factor": {
+                          "rank": "100000",
+                          "symbol": "04",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "FactorText": [
+                          "explain: One of the factors your CIBIL Score depends on is the timely payments you make towards your outstanding loans and credit cards. If the percentage of credit card and loan accounts for which payments have been made on time, is high, your CIBIL Score will be impacted positively. To maintain a good CIBIL Score, ensure your payments are made by the due date for each of the loans or credit facilities that you have availed. Timely payments will impact your score positively.",
+                          "factor: One of the factors your CIBIL Score depends on is the timely payments you make towards your outstanding loans and credit cards. If the percentage of credit card and loan accounts for which payments have been made on time, is high, your CIBIL Score will be impacted positively. To maintain a good CIBIL Score, ensure your payments are made by the due date for each of the loans or credit facilities that you have availed. Timely payments will impact your score positively."
+                        ],
+                        "bureauCode": "04"
+                      }
+                    ]
+                  },
+                  "borrowerKey": "4505007152",
+                  "BorrowerName": {
+                    "Name": {
+                      "Forename": "PIYUSH  SHARMA"
+                    },
+                    "Source": {
+                      "Bureau": {
+                        "rank": "100000",
+                        "symbol": "CIBIL",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "Locale": "en_IN",
+                      "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                      "BorrowerKey": "4505007152",
+                      "InquiryDate": "2025-12-06+05:30"
+                    },
+                    "NameType": {
+                      "rank": "100000",
+                      "symbol": "",
+                      "description": "",
+                      "abbreviation": ""
+                    },
+                    "partitionSet": "0"
+                  },
+                  "EmailAddress": [
+                    {
+                      "Email": "PIYUSHNIKU718@GMAIL.COM",
+                      "serialNumber": "519158033"
+                    },
+                    {
+                      "Email": "PIYUSHNIKU718@GMAIL.COM",
+                      "serialNumber": "172986922"
+                    }
+                  ],
+                  "BorrowerAddress": [
+                    {
+                      "Origin": {
+                        "rank": "100000",
+                        "symbol": "HDFC BANK",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "Dwelling": {
+                        "rank": "100000",
+                        "symbol": "03",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "Ownership": {
+                        "rank": "100000",
+                        "symbol": "01",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enrichMode": "R",
+                      "addressOrder": "0",
+                      "dateReported": "2023-09-30+05:30",
+                      "partitionSet": "0",
+                      "CreditAddress": {
+                        "City": "",
+                        "Region": "06",
+                        "PostalCode": "122001",
+                        "AddressType": "",
+                        "SerialNumber": "1845251482",
+                        "StreetAddress": "PLOT NO 137 SECTOR 44 GURGAON"
+                      }
+                    },
+                    {
+                      "Origin": {
+                        "rank": "100000",
+                        "symbol": "NAVI",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "Dwelling": {
+                        "rank": "100000",
+                        "symbol": "02",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "Ownership": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enrichMode": "E",
+                      "addressOrder": "1",
+                      "dateReported": "2022-05-19+05:30",
+                      "partitionSet": "1",
+                      "CreditAddress": {
+                        "City": "",
+                        "Region": "99",
+                        "PostalCode": "999998",
+                        "AddressType": "",
+                        "SerialNumber": "1585069856",
+                        "StreetAddress": "BANGALORE NORTH,KARNATAKA"
+                      }
+                    },
+                    {
+                      "Origin": {
+                        "rank": "100000",
+                        "symbol": "JALANCHEMICAL",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "Dwelling": {
+                        "rank": "100000",
+                        "symbol": "01",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "Ownership": {
+                        "rank": "100000",
+                        "symbol": "01",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enrichMode": "R",
+                      "addressOrder": "2",
+                      "dateReported": "2021-07-31+05:30",
+                      "partitionSet": "2",
+                      "CreditAddress": {
+                        "City": "",
+                        "Region": "07",
+                        "PostalCode": "110017",
+                        "AddressType": "",
+                        "SerialNumber": "1461903569",
+                        "StreetAddress": "718/1, CHIRAG DELHI, SOUTH DELHI, DELHI 718/1, CHIRAG DELHI, SOUTH DELHI, DELHI SOUTH DELHI"
+                      }
+                    }
+                  ],
+                  "CreditStatement": {
+                    "Source": {
+                      "Bureau": {
+                        "rank": "100000",
+                        "symbol": "CIBIL",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "Locale": "en_IN",
+                      "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                      "BorrowerKey": "4505007152",
+                      "InquiryDate": "2025-12-06+05:30"
+                    },
+                    "statement": "",
+                    "dateUpdated": "",
+                    "StatementType": {
+                      "rank": "100000",
+                      "symbol": "DISPUTE",
+                      "description": "",
+                      "abbreviation": ""
+                    }
+                  },
+                  "BorrowerTelephone": {
+                    "Source": {
+                      "Bureau": {
+                        "rank": "100000",
+                        "symbol": "CIBIL",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "Locale": "en_IN",
+                      "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                      "BorrowerKey": "4505007152",
+                      "InquiryDate": "2025-12-06+05:30"
+                    },
+                    "PhoneType": {
+                      "rank": "100000",
+                      "symbol": "01",
+                      "description": "",
+                      "abbreviation": ""
+                    },
+                    "enrichMode": "R",
+                    "PhoneNumber": {
+                      "Number": "7982103891",
+                      "SerialNumber": "1349410701"
+                    },
+                    "partitionSet": "0"
+                  },
+                  "IdentifierPartition": {
+                    "Identifier": [
+                      {
+                        "ID": {
+                          "Id": "4505007152",
+                          "IdentifierName": "SocialId"
+                        },
+                        "Source": {
+                          "Bureau": {
+                            "rank": "100000",
+                            "symbol": "CIBIL",
+                            "description": "",
+                            "abbreviation": ""
+                          },
+                          "Locale": "en_IN",
+                          "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                          "BorrowerKey": "4505007152",
+                          "InquiryDate": "2025-12-06+05:30"
+                        }
+                      },
+                      {
+                        "ID": {
+                          "Id": "OPAPS3886D",
+                          "SerialNumber": "1012302584",
+                          "IdentifierName": "TaxId"
+                        },
+                        "Source": {
+                          "Bureau": {
+                            "rank": "100000",
+                            "symbol": "CIBIL",
+                            "description": "",
+                            "abbreviation": ""
+                          },
+                          "Locale": "en_IN",
+                          "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                          "BorrowerKey": "4505007152",
+                          "InquiryDate": "2025-12-06+05:30"
+                        },
+                        "enrichMode": "R"
+                      },
+                      {
+                        "ID": {
+                          "Id": "NEC2496362",
+                          "SerialNumber": "760259964",
+                          "IdentifierName": "VoterId"
+                        },
+                        "Source": {
+                          "Bureau": {
+                            "rank": "100000",
+                            "symbol": "CIBIL",
+                            "description": "",
+                            "abbreviation": ""
+                          },
+                          "Locale": "en_IN",
+                          "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                          "BorrowerKey": "4505007152",
+                          "InquiryDate": "2025-12-06+05:30"
+                        },
+                        "enrichMode": "R"
+                      },
+                      {
+                        "ID": {
+                          "Id": "40065902613111",
+                          "SerialNumber": "1426319166",
+                          "IdentifierName": "CkycId"
+                        },
+                        "Source": {
+                          "Bureau": {
+                            "rank": "100000",
+                            "symbol": "CIBIL",
+                            "description": "",
+                            "abbreviation": ""
+                          },
+                          "Locale": "en_IN",
+                          "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                          "BorrowerKey": "4505007152",
+                          "InquiryDate": "2025-12-06+05:30"
+                        },
+                        "enrichMode": "R"
+                      }
+                    ]
+                  }
+                },
+                "ReferenceKey": "10019971109",
+                "FraudIndicator": false,
+                "currentversion": "5.0",
+                "InquiryPartition": [
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "125000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2025-10-23+05:30",
+                      "inquiryType": "13",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "9806934823",
+                      "subscriberName": "SMARTPRIS",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "94375",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2025-09-25+05:30",
+                      "inquiryType": "13",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "9664239341",
+                      "subscriberName": "IDFC FIRST BANK",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "1000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2024-12-30+05:30",
+                      "inquiryType": "10",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "8545002909",
+                      "subscriberName": "RBL BANK",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "1000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2024-10-06+05:30",
+                      "inquiryType": "10",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "8200602063",
+                      "subscriberName": "HDFC BANK",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "10000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-12-25+05:30",
+                      "inquiryType": "10",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6936209822",
+                      "subscriberName": "SBI CARD",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "200000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-12-11+05:30",
+                      "inquiryType": "05",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6868953966",
+                      "subscriberName": "EARLYSALARY",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "50000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-11-30+05:30",
+                      "inquiryType": "06",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6816449293",
+                      "subscriberName": "DMIFINANCE",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "150000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-11-17+05:30",
+                      "inquiryType": "00",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6756822317",
+                      "subscriberName": "BAJAJ FIN LTD",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "50000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-11-09+05:30",
+                      "inquiryType": "06",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6721244783",
+                      "subscriberName": "DMIFINANCE",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "1000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-10-25+05:30",
+                      "inquiryType": "10",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6645170635",
+                      "subscriberName": "HDFC BANK",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "1000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-10-21+05:30",
+                      "inquiryType": "10",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6626904210",
+                      "subscriberName": "HDFC BANK",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "10000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-10-13+05:30",
+                      "inquiryType": "10",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6586876763",
+                      "subscriberName": "AXIS BANK",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "50000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-10-02+05:30",
+                      "inquiryType": "10",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6529334114",
+                      "subscriberName": "BOB FINANCIAL",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "1000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-10-02+05:30",
+                      "inquiryType": "10",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6526926251",
+                      "subscriberName": "HDFC BANK",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "10000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-09-12+05:30",
+                      "inquiryType": "10",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6430522176",
+                      "subscriberName": "SBI CARD",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "61490",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-09-04+05:30",
+                      "inquiryType": "06",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6391003585",
+                      "subscriberName": "BAJAJ FIN LTD",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "20000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-07-18+05:30",
+                      "inquiryType": "06",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "6154578960",
+                      "subscriberName": "BAJAJ FIN LTD",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "1000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-06-02+05:30",
+                      "inquiryType": "10",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "5934899043",
+                      "subscriberName": "HDFC BANK",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "25000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-03-08+05:30",
+                      "inquiryType": "05",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "5565627963",
+                      "subscriberName": "BAJAJ FIN LTD",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "1000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2023-03-05+05:30",
+                      "inquiryType": "10",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "5555247704",
+                      "subscriberName": "HDFC BANK",
+                      "subscriberNumber": ""
+                    }
+                  },
+                  {
+                    "Inquiry": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "amount": "10000",
+                      "bureau": "",
+                      "description": "",
+                      "inquiryDate": "2022-12-28+05:30",
+                      "inquiryType": "10",
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "enqControlNum": "5317167597",
+                      "subscriberName": "AXIS BANK",
+                      "subscriberNumber": ""
+                    }
+                  }
+                ],
+                "DeceasedIndicator": false,
+                "SafetyCheckPassed": true,
+                "TradeLinePartition": [
+                  {
+                    "Tradeline": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "branch": "",
+                      "bureau": "",
+                      "position": "0",
+                      "PayStatus": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "OpenClosed": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateOpened": "2021-03-16+05:30",
+                      "DisputeFlag": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "highBalance": "1000",
+                      "GrantedTrade": {
+                        "TermType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CashLimit": "-1",
+                        "EMIAmount": "-1",
+                        "CreditType": {
+                          "rank": "100000",
+                          "symbol": "69",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "collateral": "-1",
+                        "termMonths": "3",
+                        "AccountType": {
+                          "rank": "100000",
+                          "symbol": "69",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CreditLimit": "-1",
+                        "interestRate": "-1.00",
+                        "serialNumber": "1810367702",
+                        "amountPastDue": "3202",
+                        "CollateralType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "WorstPayStatus": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "PayStatusHistory": {
+                          "status": "900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,888,831,831,742,742,742,697,685,655,624,595,565,",
+                          "endDate": "2022-12-01+05:30",
+                          "startDate": "2025-11-01+05:30",
+                          "MonthlyPayStatus": [
+                            {
+                              "date": "2025-11-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-10-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-09-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-08-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-07-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-06-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-05-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-04-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-03-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-02-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-01-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-12-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-11-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-10-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-09-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-08-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-07-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-06-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-05-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-04-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-03-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-02-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-01-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2023-12-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2023-11-01+05:30",
+                              "status": "888"
+                            },
+                            {
+                              "date": "2023-10-01+05:30",
+                              "status": "831"
+                            },
+                            {
+                              "date": "2023-09-01+05:30",
+                              "status": "831"
+                            },
+                            {
+                              "date": "2023-08-01+05:30",
+                              "status": "742"
+                            },
+                            {
+                              "date": "2023-07-01+05:30",
+                              "status": "742"
+                            },
+                            {
+                              "date": "2023-06-01+05:30",
+                              "status": "742"
+                            },
+                            {
+                              "date": "2023-05-01+05:30",
+                              "status": "697"
+                            },
+                            {
+                              "date": "2023-04-01+05:30",
+                              "status": "685"
+                            },
+                            {
+                              "date": "2023-03-01+05:30",
+                              "status": "655"
+                            },
+                            {
+                              "date": "2023-02-01+05:30",
+                              "status": "624"
+                            },
+                            {
+                              "date": "2023-01-01+05:30",
+                              "status": "595"
+                            },
+                            {
+                              "date": "2022-12-01+05:30",
+                              "status": "565"
+                            }
+                          ]
+                        },
+                        "PaymentFrequency": {
+                          "rank": "100000",
+                          "symbol": "05",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "actualPaymentAmount": "-1"
+                      },
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "creditorName": "JALANCHEMICAL",
+                      "dateReported": "2025-11-15+05:30",
+                      "accountNumber": "CRA64C60DFID16413845",
+                      "accountsSoldTo": "",
+                      "currentBalance": "3202",
+                      "subscriberCode": "47190001",
+                      "thirdPartyName": "",
+                      "AccountCondition": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "noOfParticipants": "",
+                      "settlementAmount": "-1",
+                      "AccountDesignator": {
+                        "rank": "100000",
+                        "symbol": "1",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "writtenOffAmtTotal": "-1",
+                      "writtenOffPrincipal": "-1",
+                      "VerificationIndicator": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      }
+                    },
+                    "accountTypeSymbol": "69",
+                    "accountTypeDescription": "",
+                    "accountTypeAbbreviation": ""
+                  },
+                  {
+                    "Tradeline": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "branch": "",
+                      "bureau": "",
+                      "position": "1",
+                      "PayStatus": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "OpenClosed": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateOpened": "2021-03-05+05:30",
+                      "DisputeFlag": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "highBalance": "1000",
+                      "GrantedTrade": {
+                        "TermType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CashLimit": "-1",
+                        "EMIAmount": "-1",
+                        "CreditType": {
+                          "rank": "100000",
+                          "symbol": "69",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "collateral": "-1",
+                        "termMonths": "3",
+                        "AccountType": {
+                          "rank": "100000",
+                          "symbol": "69",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CreditLimit": "-1",
+                        "interestRate": "-1.00",
+                        "serialNumber": "1810838458",
+                        "amountPastDue": "3326",
+                        "CollateralType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "WorstPayStatus": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "PayStatusHistory": {
+                          "status": "900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,900,889,889,889,857,800,800,711,711,711,666,654,624,593,564,534,",
+                          "endDate": "2022-12-01+05:30",
+                          "startDate": "2025-11-01+05:30",
+                          "MonthlyPayStatus": [
+                            {
+                              "date": "2025-11-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-10-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-09-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-08-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-07-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-06-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-05-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-04-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-03-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-02-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2025-01-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-12-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-11-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-10-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-09-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-08-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-07-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-06-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-05-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-04-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-03-01+05:30",
+                              "status": "900"
+                            },
+                            {
+                              "date": "2024-02-01+05:30",
+                              "status": "889"
+                            },
+                            {
+                              "date": "2024-01-01+05:30",
+                              "status": "889"
+                            },
+                            {
+                              "date": "2023-12-01+05:30",
+                              "status": "889"
+                            },
+                            {
+                              "date": "2023-11-01+05:30",
+                              "status": "857"
+                            },
+                            {
+                              "date": "2023-10-01+05:30",
+                              "status": "800"
+                            },
+                            {
+                              "date": "2023-09-01+05:30",
+                              "status": "800"
+                            },
+                            {
+                              "date": "2023-08-01+05:30",
+                              "status": "711"
+                            },
+                            {
+                              "date": "2023-07-01+05:30",
+                              "status": "711"
+                            },
+                            {
+                              "date": "2023-06-01+05:30",
+                              "status": "711"
+                            },
+                            {
+                              "date": "2023-05-01+05:30",
+                              "status": "666"
+                            },
+                            {
+                              "date": "2023-04-01+05:30",
+                              "status": "654"
+                            },
+                            {
+                              "date": "2023-03-01+05:30",
+                              "status": "624"
+                            },
+                            {
+                              "date": "2023-02-01+05:30",
+                              "status": "593"
+                            },
+                            {
+                              "date": "2023-01-01+05:30",
+                              "status": "564"
+                            },
+                            {
+                              "date": "2022-12-01+05:30",
+                              "status": "534"
+                            }
+                          ]
+                        },
+                        "PaymentFrequency": {
+                          "rank": "100000",
+                          "symbol": "05",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "actualPaymentAmount": "-1"
+                      },
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "creditorName": "JALANCHEMICAL",
+                      "dateReported": "2025-11-15+05:30",
+                      "accountNumber": "CR2F1860FEID16037647",
+                      "accountsSoldTo": "",
+                      "currentBalance": "3326",
+                      "subscriberCode": "47190001",
+                      "thirdPartyName": "",
+                      "AccountCondition": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "noOfParticipants": "",
+                      "settlementAmount": "-1",
+                      "AccountDesignator": {
+                        "rank": "100000",
+                        "symbol": "1",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "writtenOffAmtTotal": "-1",
+                      "writtenOffPrincipal": "-1",
+                      "VerificationIndicator": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      }
+                    },
+                    "accountTypeSymbol": "69",
+                    "accountTypeDescription": "",
+                    "accountTypeAbbreviation": ""
+                  },
+                  {
+                    "Tradeline": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "branch": "",
+                      "bureau": "",
+                      "position": "2",
+                      "PayStatus": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "OpenClosed": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateOpened": "2023-09-09+05:30",
+                      "DisputeFlag": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "highBalance": "16000",
+                      "GrantedTrade": {
+                        "TermType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CashLimit": "-1",
+                        "EMIAmount": "-1",
+                        "CreditType": {
+                          "rank": "100000",
+                          "symbol": "05",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "collateral": "-1",
+                        "termMonths": "-1",
+                        "AccountType": {
+                          "rank": "100000",
+                          "symbol": "05",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CreditLimit": "-1",
+                        "interestRate": "-1.00",
+                        "serialNumber": "2687935019",
+                        "amountPastDue": "10445",
+                        "CollateralType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "WorstPayStatus": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "dateLastPayment": "2025-03-27+05:30",
+                        "PayStatusHistory": {
+                          "status": "747,725,694,664,633,602,572,541,511,480,452,421,390,360,329,299,268,237,207,176,146,115,86,55,24,0,0,",
+                          "endDate": "2023-09-01+05:30",
+                          "startDate": "2025-11-01+05:30",
+                          "MonthlyPayStatus": [
+                            {
+                              "date": "2025-11-01+05:30",
+                              "status": "747"
+                            },
+                            {
+                              "date": "2025-10-01+05:30",
+                              "status": "725"
+                            },
+                            {
+                              "date": "2025-09-01+05:30",
+                              "status": "694"
+                            },
+                            {
+                              "date": "2025-08-01+05:30",
+                              "status": "664"
+                            },
+                            {
+                              "date": "2025-07-01+05:30",
+                              "status": "633"
+                            },
+                            {
+                              "date": "2025-06-01+05:30",
+                              "status": "602"
+                            },
+                            {
+                              "date": "2025-05-01+05:30",
+                              "status": "572"
+                            },
+                            {
+                              "date": "2025-04-01+05:30",
+                              "status": "541"
+                            },
+                            {
+                              "date": "2025-03-01+05:30",
+                              "status": "511"
+                            },
+                            {
+                              "date": "2025-02-01+05:30",
+                              "status": "480"
+                            },
+                            {
+                              "date": "2025-01-01+05:30",
+                              "status": "452"
+                            },
+                            {
+                              "date": "2024-12-01+05:30",
+                              "status": "421"
+                            },
+                            {
+                              "date": "2024-11-01+05:30",
+                              "status": "390"
+                            },
+                            {
+                              "date": "2024-10-01+05:30",
+                              "status": "360"
+                            },
+                            {
+                              "date": "2024-09-01+05:30",
+                              "status": "329"
+                            },
+                            {
+                              "date": "2024-08-01+05:30",
+                              "status": "299"
+                            },
+                            {
+                              "date": "2024-07-01+05:30",
+                              "status": "268"
+                            },
+                            {
+                              "date": "2024-06-01+05:30",
+                              "status": "237"
+                            },
+                            {
+                              "date": "2024-05-01+05:30",
+                              "status": "207"
+                            },
+                            {
+                              "date": "2024-04-01+05:30",
+                              "status": "176"
+                            },
+                            {
+                              "date": "2024-03-01+05:30",
+                              "status": "146"
+                            },
+                            {
+                              "date": "2024-02-01+05:30",
+                              "status": "115"
+                            },
+                            {
+                              "date": "2024-01-01+05:30",
+                              "status": "86"
+                            },
+                            {
+                              "date": "2023-12-01+05:30",
+                              "status": "55"
+                            },
+                            {
+                              "date": "2023-11-01+05:30",
+                              "status": "24"
+                            },
+                            {
+                              "date": "2023-10-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-09-01+05:30",
+                              "status": "0"
+                            }
+                          ]
+                        },
+                        "PaymentFrequency": {
+                          "rank": "100000",
+                          "symbol": "03",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "actualPaymentAmount": "-1"
+                      },
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "creditorName": "HDFC BANK",
+                      "dateReported": "2025-11-22+05:30",
+                      "accountNumber": "459713579",
+                      "accountsSoldTo": "",
+                      "currentBalance": "10337",
+                      "subscriberCode": "3080001",
+                      "thirdPartyName": "",
+                      "AccountCondition": {
+                        "rank": "100000",
+                        "symbol": "02",
+                        "description": "",
+                        "abbreviation": "creditFacilityStatus"
+                      },
+                      "noOfParticipants": "",
+                      "settlementAmount": "-1",
+                      "AccountDesignator": {
+                        "rank": "100000",
+                        "symbol": "1",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateAccountStatus": "2025-03-27+05:30",
+                      "writtenOffAmtTotal": "10446",
+                      "writtenOffPrincipal": "10337",
+                      "VerificationIndicator": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      }
+                    },
+                    "accountTypeSymbol": "05",
+                    "accountTypeDescription": "",
+                    "accountTypeAbbreviation": ""
+                  },
+                  {
+                    "Tradeline": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "branch": "",
+                      "bureau": "",
+                      "position": "3",
+                      "PayStatus": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "OpenClosed": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateClosed": "2025-07-29+05:30",
+                      "dateOpened": "2024-10-29+05:30",
+                      "DisputeFlag": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "highBalance": "21850",
+                      "GrantedTrade": {
+                        "TermType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CashLimit": "-1",
+                        "EMIAmount": "-1",
+                        "CreditType": {
+                          "rank": "100000",
+                          "symbol": "07",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "collateral": "21850",
+                        "termMonths": "12",
+                        "AccountType": {
+                          "rank": "100000",
+                          "symbol": "07",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CreditLimit": "-1",
+                        "interestRate": "24.00",
+                        "serialNumber": "3304180641",
+                        "amountPastDue": "0",
+                        "CollateralType": {
+                          "rank": "100000",
+                          "symbol": "02",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "WorstPayStatus": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "dateLastPayment": "2025-07-29+05:30",
+                        "PayStatusHistory": {
+                          "status": "0,0,0,0,0,0,0,0,0,0,0,",
+                          "endDate": "2024-10-01+05:30",
+                          "startDate": "2025-08-01+05:30",
+                          "MonthlyPayStatus": [
+                            {
+                              "date": "2025-08-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-07-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-06-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-05-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-04-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-03-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-02-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-01-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-12-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-11-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-10-01+05:30",
+                              "status": "0"
+                            }
+                          ]
+                        },
+                        "PaymentFrequency": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "actualPaymentAmount": "21850"
+                      },
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "creditorName": "MUTHOOTNAN",
+                      "dateReported": "2025-08-15+05:30",
+                      "accountNumber": "3596MUL00007208",
+                      "accountsSoldTo": "",
+                      "currentBalance": "0",
+                      "subscriberCode": "78890001",
+                      "thirdPartyName": "",
+                      "AccountCondition": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "noOfParticipants": "",
+                      "settlementAmount": "-1",
+                      "AccountDesignator": {
+                        "rank": "100000",
+                        "symbol": "1",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateAccountStatus": "2025-07-29+05:30",
+                      "writtenOffAmtTotal": "-1",
+                      "writtenOffPrincipal": "-1",
+                      "VerificationIndicator": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      }
+                    },
+                    "accountTypeSymbol": "07",
+                    "accountTypeDescription": "",
+                    "accountTypeAbbreviation": ""
+                  },
+                  {
+                    "Tradeline": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "branch": "",
+                      "bureau": "",
+                      "position": "4",
+                      "PayStatus": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "OpenClosed": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateClosed": "2025-07-29+05:30",
+                      "dateOpened": "2024-10-29+05:30",
+                      "DisputeFlag": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "highBalance": "21350",
+                      "GrantedTrade": {
+                        "TermType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CashLimit": "-1",
+                        "EMIAmount": "-1",
+                        "CreditType": {
+                          "rank": "100000",
+                          "symbol": "07",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "collateral": "21350",
+                        "termMonths": "12",
+                        "AccountType": {
+                          "rank": "100000",
+                          "symbol": "07",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CreditLimit": "-1",
+                        "interestRate": "24.00",
+                        "serialNumber": "3304180618",
+                        "amountPastDue": "0",
+                        "CollateralType": {
+                          "rank": "100000",
+                          "symbol": "02",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "WorstPayStatus": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "dateLastPayment": "2025-07-29+05:30",
+                        "PayStatusHistory": {
+                          "status": "0,0,0,0,0,0,0,0,0,0,0,",
+                          "endDate": "2024-10-01+05:30",
+                          "startDate": "2025-08-01+05:30",
+                          "MonthlyPayStatus": [
+                            {
+                              "date": "2025-08-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-07-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-06-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-05-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-04-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-03-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-02-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2025-01-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-12-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-11-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-10-01+05:30",
+                              "status": "0"
+                            }
+                          ]
+                        },
+                        "PaymentFrequency": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "actualPaymentAmount": "21350"
+                      },
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "creditorName": "MUTHOOTNAN",
+                      "dateReported": "2025-08-15+05:30",
+                      "accountNumber": "3596MUL00007209",
+                      "accountsSoldTo": "",
+                      "currentBalance": "0",
+                      "subscriberCode": "78890001",
+                      "thirdPartyName": "",
+                      "AccountCondition": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "noOfParticipants": "",
+                      "settlementAmount": "-1",
+                      "AccountDesignator": {
+                        "rank": "100000",
+                        "symbol": "1",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateAccountStatus": "2025-07-29+05:30",
+                      "writtenOffAmtTotal": "-1",
+                      "writtenOffPrincipal": "-1",
+                      "VerificationIndicator": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      }
+                    },
+                    "accountTypeSymbol": "07",
+                    "accountTypeDescription": "",
+                    "accountTypeAbbreviation": ""
+                  },
+                  {
+                    "Tradeline": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "branch": "",
+                      "bureau": "",
+                      "position": "5",
+                      "PayStatus": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "OpenClosed": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateClosed": "2024-10-29+05:30",
+                      "dateOpened": "2023-07-31+05:30",
+                      "DisputeFlag": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "highBalance": "16200",
+                      "GrantedTrade": {
+                        "TermType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CashLimit": "-1",
+                        "EMIAmount": "-1",
+                        "CreditType": {
+                          "rank": "100000",
+                          "symbol": "07",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "collateral": "16200",
+                        "termMonths": "12",
+                        "AccountType": {
+                          "rank": "100000",
+                          "symbol": "07",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CreditLimit": "-1",
+                        "interestRate": "24.00",
+                        "serialNumber": "2601279939",
+                        "amountPastDue": "0",
+                        "CollateralType": {
+                          "rank": "100000",
+                          "symbol": "02",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "WorstPayStatus": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "dateLastPayment": "2024-10-29+05:30",
+                        "PayStatusHistory": {
+                          "status": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,",
+                          "endDate": "2023-07-01+05:30",
+                          "startDate": "2024-11-01+05:30",
+                          "MonthlyPayStatus": [
+                            {
+                              "date": "2024-11-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-10-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-09-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-08-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-07-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-06-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-05-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-04-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-03-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-02-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-01-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-12-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-11-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-10-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-09-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-08-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-07-01+05:30",
+                              "status": "0"
+                            }
+                          ]
+                        },
+                        "PaymentFrequency": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "actualPaymentAmount": "16200"
+                      },
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "creditorName": "MUTHOOTNAN",
+                      "dateReported": "2024-11-15+05:30",
+                      "accountNumber": "3596MUL00006186",
+                      "accountsSoldTo": "",
+                      "currentBalance": "0",
+                      "subscriberCode": "78890001",
+                      "thirdPartyName": "",
+                      "AccountCondition": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "noOfParticipants": "",
+                      "settlementAmount": "-1",
+                      "AccountDesignator": {
+                        "rank": "100000",
+                        "symbol": "1",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateAccountStatus": "2024-10-29+05:30",
+                      "writtenOffAmtTotal": "-1",
+                      "writtenOffPrincipal": "-1",
+                      "VerificationIndicator": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      }
+                    },
+                    "accountTypeSymbol": "07",
+                    "accountTypeDescription": "",
+                    "accountTypeAbbreviation": ""
+                  },
+                  {
+                    "Tradeline": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "branch": "",
+                      "bureau": "",
+                      "position": "6",
+                      "PayStatus": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "OpenClosed": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateClosed": "2024-10-29+05:30",
+                      "dateOpened": "2023-07-24+05:30",
+                      "DisputeFlag": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "highBalance": "16500",
+                      "GrantedTrade": {
+                        "TermType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CashLimit": "-1",
+                        "EMIAmount": "-1",
+                        "CreditType": {
+                          "rank": "100000",
+                          "symbol": "07",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "collateral": "16600",
+                        "termMonths": "12",
+                        "AccountType": {
+                          "rank": "100000",
+                          "symbol": "07",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CreditLimit": "-1",
+                        "interestRate": "24.00",
+                        "serialNumber": "2599116147",
+                        "amountPastDue": "0",
+                        "CollateralType": {
+                          "rank": "100000",
+                          "symbol": "02",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "WorstPayStatus": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "dateLastPayment": "2024-10-29+05:30",
+                        "PayStatusHistory": {
+                          "status": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,",
+                          "endDate": "2023-07-01+05:30",
+                          "startDate": "2024-11-01+05:30",
+                          "MonthlyPayStatus": [
+                            {
+                              "date": "2024-11-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-10-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-09-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-08-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-07-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-06-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-05-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-04-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-03-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-02-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2024-01-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-12-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-11-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-10-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-09-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-08-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2023-07-01+05:30",
+                              "status": "0"
+                            }
+                          ]
+                        },
+                        "PaymentFrequency": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "actualPaymentAmount": "16500"
+                      },
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "creditorName": "MUTHOOTNAN",
+                      "dateReported": "2024-11-15+05:30",
+                      "accountNumber": "3596MUL00006179",
+                      "accountsSoldTo": "",
+                      "currentBalance": "0",
+                      "subscriberCode": "78890001",
+                      "thirdPartyName": "",
+                      "AccountCondition": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "noOfParticipants": "",
+                      "settlementAmount": "-1",
+                      "AccountDesignator": {
+                        "rank": "100000",
+                        "symbol": "1",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateAccountStatus": "2024-10-29+05:30",
+                      "writtenOffAmtTotal": "-1",
+                      "writtenOffPrincipal": "-1",
+                      "VerificationIndicator": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      }
+                    },
+                    "accountTypeSymbol": "07",
+                    "accountTypeDescription": "",
+                    "accountTypeAbbreviation": ""
+                  },
+                  {
+                    "Tradeline": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "branch": "",
+                      "bureau": "",
+                      "position": "7",
+                      "PayStatus": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "OpenClosed": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateClosed": "2021-11-22+05:30",
+                      "dateOpened": "2021-04-30+05:30",
+                      "DisputeFlag": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "highBalance": "1000",
+                      "GrantedTrade": {
+                        "TermType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CashLimit": "-1",
+                        "EMIAmount": "-1",
+                        "CreditType": {
+                          "rank": "100000",
+                          "symbol": "05",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "collateral": "-1",
+                        "termMonths": "2",
+                        "AccountType": {
+                          "rank": "100000",
+                          "symbol": "05",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CreditLimit": "-1",
+                        "interestRate": "0.00",
+                        "serialNumber": "1810585610",
+                        "amountPastDue": "0",
+                        "CollateralType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "WorstPayStatus": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "dateLastPayment": "2021-11-22+05:30",
+                        "PayStatusHistory": {
+                          "status": "0,128,107,73,69,",
+                          "endDate": "2021-07-01+05:30",
+                          "startDate": "2021-11-01+05:30",
+                          "MonthlyPayStatus": [
+                            {
+                              "date": "2021-11-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2021-10-01+05:30",
+                              "status": "128"
+                            },
+                            {
+                              "date": "2021-09-01+05:30",
+                              "status": "107"
+                            },
+                            {
+                              "date": "2021-08-01+05:30",
+                              "status": "73"
+                            },
+                            {
+                              "date": "2021-07-01+05:30",
+                              "status": "69"
+                            }
+                          ]
+                        },
+                        "PaymentFrequency": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "actualPaymentAmount": "-1"
+                      },
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "creditorName": "JALANCHEMICAL",
+                      "dateReported": "2021-11-30+05:30",
+                      "accountNumber": "CRBBDC6070ID17845709",
+                      "accountsSoldTo": "",
+                      "currentBalance": "0",
+                      "subscriberCode": "47190001",
+                      "thirdPartyName": "",
+                      "AccountCondition": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "noOfParticipants": "",
+                      "settlementAmount": "-1",
+                      "AccountDesignator": {
+                        "rank": "100000",
+                        "symbol": "1",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateAccountStatus": "2021-11-22+05:30",
+                      "writtenOffAmtTotal": "-1",
+                      "writtenOffPrincipal": "-1",
+                      "VerificationIndicator": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      }
+                    },
+                    "accountTypeSymbol": "05",
+                    "accountTypeDescription": "",
+                    "accountTypeAbbreviation": ""
+                  },
+                  {
+                    "Tradeline": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "branch": "",
+                      "bureau": "",
+                      "position": "8",
+                      "PayStatus": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "OpenClosed": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateClosed": "2022-03-20+05:30",
+                      "dateOpened": "2021-03-16+05:30",
+                      "DisputeFlag": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "highBalance": "1000",
+                      "GrantedTrade": {
+                        "TermType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CashLimit": "-1",
+                        "EMIAmount": "-1",
+                        "CreditType": {
+                          "rank": "100000",
+                          "symbol": "05",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "collateral": "-1",
+                        "termMonths": "3",
+                        "AccountType": {
+                          "rank": "100000",
+                          "symbol": "05",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CreditLimit": "-1",
+                        "interestRate": "-1.00",
+                        "serialNumber": "1810366224",
+                        "amountPastDue": "0",
+                        "CollateralType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "WorstPayStatus": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "dateLastPayment": "2022-03-20+05:30",
+                        "PayStatusHistory": {
+                          "status": "0,XXX,232,230,145,228,228,225,224,",
+                          "endDate": "2021-07-01+05:30",
+                          "startDate": "2022-03-01+05:30",
+                          "MonthlyPayStatus": [
+                            {
+                              "date": "2022-03-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2022-02-01+05:30",
+                              "status": "XXX"
+                            },
+                            {
+                              "date": "2022-01-01+05:30",
+                              "status": "232"
+                            },
+                            {
+                              "date": "2021-12-01+05:30",
+                              "status": "230"
+                            },
+                            {
+                              "date": "2021-11-01+05:30",
+                              "status": "145"
+                            },
+                            {
+                              "date": "2021-10-01+05:30",
+                              "status": "228"
+                            },
+                            {
+                              "date": "2021-09-01+05:30",
+                              "status": "228"
+                            },
+                            {
+                              "date": "2021-08-01+05:30",
+                              "status": "225"
+                            },
+                            {
+                              "date": "2021-07-01+05:30",
+                              "status": "224"
+                            }
+                          ]
+                        },
+                        "PaymentFrequency": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "actualPaymentAmount": "-1"
+                      },
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "creditorName": "JALANCHEMICAL",
+                      "dateReported": "2022-03-31+05:30",
+                      "accountNumber": "CR2559600FID16410784",
+                      "accountsSoldTo": "",
+                      "currentBalance": "0",
+                      "subscriberCode": "47190001",
+                      "thirdPartyName": "",
+                      "AccountCondition": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "noOfParticipants": "",
+                      "settlementAmount": "-1",
+                      "AccountDesignator": {
+                        "rank": "100000",
+                        "symbol": "1",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateAccountStatus": "2022-03-20+05:30",
+                      "writtenOffAmtTotal": "-1",
+                      "writtenOffPrincipal": "-1",
+                      "VerificationIndicator": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      }
+                    },
+                    "accountTypeSymbol": "05",
+                    "accountTypeDescription": "",
+                    "accountTypeAbbreviation": ""
+                  },
+                  {
+                    "Tradeline": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "branch": "",
+                      "bureau": "",
+                      "position": "9",
+                      "PayStatus": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "OpenClosed": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateClosed": "2021-07-02+05:30",
+                      "dateOpened": "2021-02-20+05:30",
+                      "DisputeFlag": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "highBalance": "1000",
+                      "GrantedTrade": {
+                        "TermType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CashLimit": "-1",
+                        "EMIAmount": "-1",
+                        "CreditType": {
+                          "rank": "100000",
+                          "symbol": "05",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "collateral": "-1",
+                        "termMonths": "3",
+                        "AccountType": {
+                          "rank": "100000",
+                          "symbol": "05",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CreditLimit": "-1",
+                        "interestRate": "-1.00",
+                        "serialNumber": "1810844837",
+                        "amountPastDue": "0",
+                        "CollateralType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "WorstPayStatus": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "dateLastPayment": "2021-07-02+05:30",
+                        "PayStatusHistory": {
+                          "status": "0,",
+                          "endDate": "2021-07-01+05:30",
+                          "startDate": "2021-07-01+05:30",
+                          "MonthlyPayStatus": {
+                            "date": "2021-07-01+05:30",
+                            "status": "0"
+                          }
+                        },
+                        "PaymentFrequency": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "actualPaymentAmount": "-1"
+                      },
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "creditorName": "JALANCHEMICAL",
+                      "dateReported": "2021-07-31+05:30",
+                      "accountNumber": "CR21FB60C1ID15620745",
+                      "accountsSoldTo": "",
+                      "currentBalance": "0",
+                      "subscriberCode": "47190001",
+                      "thirdPartyName": "",
+                      "AccountCondition": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "noOfParticipants": "",
+                      "settlementAmount": "-1",
+                      "AccountDesignator": {
+                        "rank": "100000",
+                        "symbol": "1",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateAccountStatus": "2021-07-02+05:30",
+                      "writtenOffAmtTotal": "-1",
+                      "writtenOffPrincipal": "-1",
+                      "VerificationIndicator": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      }
+                    },
+                    "accountTypeSymbol": "05",
+                    "accountTypeDescription": "",
+                    "accountTypeAbbreviation": ""
+                  },
+                  {
+                    "Tradeline": {
+                      "Source": {
+                        "Bureau": {
+                          "rank": "100000",
+                          "symbol": "CIBIL",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "Locale": "en_IN",
+                        "Reference": "bc2a9be4-072a-4ab2-9982-bcab9768280f",
+                        "BorrowerKey": "4505007152",
+                        "InquiryDate": "2025-12-06+05:30"
+                      },
+                      "branch": "",
+                      "bureau": "",
+                      "position": "10",
+                      "PayStatus": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "OpenClosed": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateClosed": "2021-12-23+05:30",
+                      "dateOpened": "2021-02-20+05:30",
+                      "DisputeFlag": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "highBalance": "1000",
+                      "GrantedTrade": {
+                        "TermType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CashLimit": "-1",
+                        "EMIAmount": "-1",
+                        "CreditType": {
+                          "rank": "100000",
+                          "symbol": "05",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "collateral": "-1",
+                        "termMonths": "3",
+                        "AccountType": {
+                          "rank": "100000",
+                          "symbol": "05",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "CreditLimit": "-1",
+                        "interestRate": "-1.00",
+                        "serialNumber": "1810718369",
+                        "amountPastDue": "0",
+                        "CollateralType": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "WorstPayStatus": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "dateLastPayment": "2021-12-23+05:30",
+                        "PayStatusHistory": {
+                          "status": "0,200,186,164,130,126,",
+                          "endDate": "2021-07-01+05:30",
+                          "startDate": "2021-12-01+05:30",
+                          "MonthlyPayStatus": [
+                            {
+                              "date": "2021-12-01+05:30",
+                              "status": "0"
+                            },
+                            {
+                              "date": "2021-11-01+05:30",
+                              "status": "200"
+                            },
+                            {
+                              "date": "2021-10-01+05:30",
+                              "status": "186"
+                            },
+                            {
+                              "date": "2021-09-01+05:30",
+                              "status": "164"
+                            },
+                            {
+                              "date": "2021-08-01+05:30",
+                              "status": "130"
+                            },
+                            {
+                              "date": "2021-07-01+05:30",
+                              "status": "126"
+                            }
+                          ]
+                        },
+                        "PaymentFrequency": {
+                          "rank": "100000",
+                          "symbol": "",
+                          "description": "",
+                          "abbreviation": ""
+                        },
+                        "actualPaymentAmount": "-1"
+                      },
+                      "IndustryCode": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "creditorName": "JALANCHEMICAL",
+                      "dateReported": "2021-12-31+05:30",
+                      "accountNumber": "CR66AA6078ID15620342",
+                      "accountsSoldTo": "",
+                      "currentBalance": "0",
+                      "subscriberCode": "47190001",
+                      "thirdPartyName": "",
+                      "AccountCondition": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "noOfParticipants": "",
+                      "settlementAmount": "-1",
+                      "AccountDesignator": {
+                        "rank": "100000",
+                        "symbol": "1",
+                        "description": "",
+                        "abbreviation": ""
+                      },
+                      "dateAccountStatus": "2021-12-23+05:30",
+                      "writtenOffAmtTotal": "-1",
+                      "writtenOffPrincipal": "-1",
+                      "VerificationIndicator": {
+                        "rank": "100000",
+                        "symbol": "",
+                        "description": "",
+                        "abbreviation": ""
+                      }
+                    },
+                    "accountTypeSymbol": "05",
+                    "accountTypeDescription": "",
+                    "accountTypeAbbreviation": ""
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "client_id": "REQ2b4e61a17ca94f12840e2b4d364a84ad"
+    },
+    "status": 1,
+    "txn_id": "5d80cebe-075c-4407-b66a-733b230977ee",
+    "message": "Success",
+    "api_name": "Bureau(B)",
+    "billable": true,
+    "datetime": "2025-12-05 19:13:42.354178",
+    "api_category": "Financial Check"
+  }
+}

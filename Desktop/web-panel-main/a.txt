@@ -1,0 +1,5 @@
+/api/leak-data/get-corporate
+/api/leak-data/get-zomato
+/api/leak-data/get-cbse
+/api/leak-data/get-olx
+/api/leak-data/get-india-mart
